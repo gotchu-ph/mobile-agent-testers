@@ -11,7 +11,7 @@ Set via GitHub repo Settings -> Secrets and variables -> Actions, or `gh secret 
 | --- | --- | --- |
 | `GOTCHU_CUSTOMER_ENV` | test `.env` lines for `customer` | Written to app `.env` before prebuild. Test values only; never prod keys, never logs. |
 | `GOTCHU_PARTNER_ENV` | test `.env` lines for `partner` | Same, for partner. |
-| `LLM_API_KEY` | OpenCode Go API key | Set. Used with `model=opencode:opencode-go/mimo-v2-omni` (verify image support). |
+| `LLM_API_KEY` | OpenCode Go API key | Set. Recommended model: `opencode:opencode-go/deepseek-v4.1-flash` (vision, $0.15/$0.60, $0.003 cache read). |
 | `SOURCE_REPO_TOKEN` | read-only token for both private app repos | Set. Needs read access to `gotchu-ph/gotchu-customer-mobile` and `gotchu-ph/gotchu-partner-mobile`. |
 | `ARTIFACT_PASSPHRASE` | generated random passphrase | Set. |
 
