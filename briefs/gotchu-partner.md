@@ -27,9 +27,11 @@ other languages.
   requirement itself as a blocker.
 - Test-phone registrations are auto-approved in this environment (no 24-48h wait). After
   submitting registration, expect the storefront to be unlocked: continue with business
-  profile, service creation, weekly availability, block dates and the storefront preview. If
-  the account still shows "Under review" and blocks editing, record it as a test-environment
-  failure with the exact screen.
+  profile, service creation, weekly availability, block dates and the storefront preview.
+- If you signed in with an account created in an earlier run and it still shows "Under
+  review", delete the account (Settings → delete account) and register again with the same
+  test phone — fresh registrations are auto-approved. Record the delete/re-register path as
+  part of your edge-case coverage.
 - Payments/payouts are sandbox/test mode. Never enter real bank details or expect real money.
 - Do not touch real customer bookings or other QA data. Prefix generated names with
   `agent-<persona>`.
