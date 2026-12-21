@@ -33,9 +33,10 @@ EXPO_PUBLIC_API_KEY_TEST_ANDROID=<customer test android api key>
 EXPO_PUBLIC_ANDROID_CERT_SHA1=<android cert sha1>
 EXPO_PUBLIC_MAPS_KEY_ANDROID=<maps android key>
 EXPO_PUBLIC_TRTC_SDK_APP_ID=20048929
-EXPO_UNSTABLE_METRO_OPTIMIZE_GRAPH=1
-EXPO_UNSTABLE_TREE_SHAKING=1
 ```
+# Do not set EXPO_UNSTABLE_METRO_OPTIMIZE_GRAPH / EXPO_UNSTABLE_TREE_SHAKING in the
+# tester env: the graph optimizer drops NativeWind's compiled global.css, making
+# GluestackUIProvider throw on darkMode at launch.
 
 Partner `GOTCHU_PARTNER_ENV`: same, but key is
 `EXPO_PUBLIC_PARTNER_API_KEY_TEST_ANDROID=<partner test android api key>` and use the same
