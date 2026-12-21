@@ -14,19 +14,22 @@ other languages.
 - If asked for OTP, use `123456` (test-environment fixed code). No SMS is sent.
 - Use a Philippine test address/city. Match your persona's city when possible; use the test city
   supported by the backend and record it.
-- KYC/documents: the emulator gallery is seeded with fake test documents. Run
-  `python3 scripts/android/seed_gallery.py` once before the first upload (rerun if the photo
-  picker shows nothing). Upload those `test-*` images for every document slot. Never upload
-  real IDs or real personal documents. The emulator gallery is empty by default — if the
-  picker shows "No photos or videos", rerun the seed script instead of recording a blocker.
+- KYC/documents: the emulator gallery is empty by default. Before the first upload, create
+  synthetic test images inside the allowed tools:
+  `adb shell screencap -p /storage/emulated/0/Pictures/test-doc-N.png` (one per slot, increment
+  N), then `adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d
+  file:///storage/emulated/0/Pictures/test-doc-N.png`. Upload those synthetic images for every
+  document slot. Never upload real IDs or real personal documents. If the picker shows "No
+  photos or videos", create the files yourself as above instead of recording a blocker.
 - A document slot that only offers the camera (e.g. Personal Valid ID, "gallery uploads not
   permitted"): use the in-app camera and take whatever the emulator's virtual scene shows.
   That capture is a valid synthetic file for the test environment; do not treat the camera
   requirement itself as a blocker.
-- Uploads are stored and reviewed later (status PENDING, never auto-verified). Passing the
-  upload step is expected to let onboarding continue to the next steps; if an admin-approval
-  gate blocks a later step, record the exact screen and whether service creation was
-  reachable.
+- Test-phone registrations are auto-approved in this environment (no 24-48h wait). After
+  submitting registration, expect the storefront to be unlocked: continue with business
+  profile, service creation, weekly availability, block dates and the storefront preview. If
+  the account still shows "Under review" and blocks editing, record it as a test-environment
+  failure with the exact screen.
 - Payments/payouts are sandbox/test mode. Never enter real bank details or expect real money.
 - Do not touch real customer bookings or other QA data. Prefix generated names with
   `agent-<persona>`.
