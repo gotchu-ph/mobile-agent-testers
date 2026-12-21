@@ -44,6 +44,23 @@ Prioritize:
    preferences, saved addresses, payment methods, language screen (English only), delete account.
 6. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
    denied permissions, background/foreground, large text, dark mode, long text.
+7. Cancellation and penalties (behavior personas): if your persona is hesitant, undecisive or
+   cancellation-prone, follow the persona goal phases. Record prices/fees shown before and
+   after, whether the app warns about a penalty before confirming, refund amount and timing,
+   and wallet/escrow state after cancellation. Never loop: one cancellation per timing window
+   is enough (early vs close to appointment).
+
+## Behavior phases (hesitant / undecisive / canceller)
+
+Play the persona, don't just describe it:
+
+- **Hesitant:** open at least two providers, read services and prices fully, go to checkout and
+  stop before paying once. Note what made you hesitate (unclear price, hidden fees, missing info).
+- **Undecisive:** switch provider/service/address/schedule at least once mid-flow, then finish
+  and pay (sandbox). Note any lost state when you went back.
+- **Canceller:** cancel a paid booking via the app. Record the exact penalty/refund wording and
+  amounts, then check wallet/bookings/chat for what actually settled. If budget allows a second
+  booking, cancel it close to the scheduled time and compare the penalty.
 
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.
 Report any test-environment failure (OTP rejected, API/auth 401, blank app, crash) prominently

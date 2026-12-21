@@ -260,5 +260,16 @@
     "test_email": "ben.agent@example.com",
     "business_name": "Ben's Agent Home Services",
     "device": {"name": "Pixel 5, Android 12, 130% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.3, "theme": "dark"}
+  },
+  {
+    "id": "c-hesitant",
+    "platform": "android",
+    "profile": "Customer, 33, Quezon City, English (PH), hesitant and undecisive: comparison-shops providers, re-reads prices, changes their mind mid-checkout, low commitment, money-careful.",
+    "goal": "Phase 1 (hesitant): browse and compare at least two providers/services, hesitate over price and details, then abandon the first checkout before paying. Phase 2 (undecisive): return, flip between providers/options, change address or schedule mid-flow, then complete a booking and pay in sandbox. Phase 3 (canceller): cancel that booking following the in-app path; record refund timing and any penalty/fee shown; if a second booking is possible, cancel it close to the appointment time and record the penalty difference. Report every hesitation point, unclear price, and cancellation outcome.",
+    "locale": "en-PH",
+    "geo": [14.6760, 121.0437],
+    "test_phone": "+639171234577",
+    "test_email": "hesitant.agent@example.com",
+    "device": {"name": "Pixel 7, Android 14, 115% font", "profile": "pixel_7", "android_api": 34, "font_scale": 1.15, "theme": "light"}
   }
 ]
