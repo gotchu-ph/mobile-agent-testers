@@ -11,9 +11,9 @@ Set via GitHub repo Settings -> Secrets and variables -> Actions, or `gh secret 
 | --- | --- | --- |
 | `GOTCHU_CUSTOMER_ENV` | test `.env` lines for `customer` | Written to app `.env` before prebuild. Test values only; never prod keys, never logs. |
 | `GOTCHU_PARTNER_ENV` | test `.env` lines for `partner` | Same, for partner. |
-| `LLM_API_KEY` | OpenCode Go API key | Used with `model=opencode:opencode-go/<vision-model>`. |
-| `SOURCE_REPO_TOKEN` | read-only token for both private app repos | Needs read access to `gotchu-ph/gotchu-customer-mobile` and `gotchu-ph/gotchu-partner-mobile` (code + Actions read for issue lookup if used). Fine-grained PAT: Contents: Read-only. |
-| `ARTIFACT_PASSPHRASE` | generated random passphrase | Already set by setup if requested. |
+| `LLM_API_KEY` | OpenCode Go API key | Set. Used with `model=opencode:opencode-go/mimo-v2-omni` (verify image support). |
+| `SOURCE_REPO_TOKEN` | read-only token for both private app repos | Set. Needs read access to `gotchu-ph/gotchu-customer-mobile` and `gotchu-ph/gotchu-partner-mobile`. |
+| `ARTIFACT_PASSPHRASE` | generated random passphrase | Set. |
 
 Encryption key pair lives at `~/.mobile-agent-testers/gotchu-ph_mobile-agent-testers.pem`
 (private, never commit) and `results_public.pem` in this repo (public key).
