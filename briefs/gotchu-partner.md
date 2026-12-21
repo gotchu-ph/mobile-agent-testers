@@ -14,9 +14,19 @@ other languages.
 - If asked for OTP, use `123456` (test-environment fixed code). No SMS is sent.
 - Use a Philippine test address/city. Match your persona's city when possible; use the test city
   supported by the backend and record it.
-- KYC/document/screening steps in test mode may be auto-approved or use the sandbox. Never
-  upload real IDs or real personal documents. If the flow blocks on Didit/liveness or document
-  upload, record the exact screen and whether the test-account path was available.
+- KYC/documents: the emulator gallery is seeded with fake test documents. Run
+  `python3 scripts/android/seed_gallery.py` once before the first upload (rerun if the photo
+  picker shows nothing). Upload those `test-*` images for every document slot. Never upload
+  real IDs or real personal documents. The emulator gallery is empty by default — if the
+  picker shows "No photos or videos", rerun the seed script instead of recording a blocker.
+- A document slot that only offers the camera (e.g. Personal Valid ID, "gallery uploads not
+  permitted"): use the in-app camera and take whatever the emulator's virtual scene shows.
+  That capture is a valid synthetic file for the test environment; do not treat the camera
+  requirement itself as a blocker.
+- Uploads are stored and reviewed later (status PENDING, never auto-verified). Passing the
+  upload step is expected to let onboarding continue to the next steps; if an admin-approval
+  gate blocks a later step, record the exact screen and whether service creation was
+  reachable.
 - Payments/payouts are sandbox/test mode. Never enter real bank details or expect real money.
 - Do not touch real customer bookings or other QA data. Prefix generated names with
   `agent-<persona>`.
