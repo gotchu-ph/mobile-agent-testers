@@ -214,5 +214,51 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "c-pia",
+    "platform": "android",
+    "profile": "Customer, 29, Manila, English (PH), books a home service on a mid-range Android phone.",
+    "goal": "Create or sign in to a customer account, complete onboarding, find and book the test partner's service, pay via sandbox, and report anything broken or confusing.",
+    "locale": "en-PH",
+    "geo": [14.5995, 120.9842],
+    "test_phone": "+639171234571",
+    "test_email": "pia.agent@example.com",
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "c-jojo",
+    "platform": "android",
+    "profile": "Customer, 58, Cebu, English (PH), larger text, dark mode, impatient with forms.",
+    "goal": "Test account recovery and booking edge cases: invalid input, back navigation, double taps, long text, permission denial, and a booking with large text.",
+    "locale": "en-PH",
+    "geo": [10.3157, 123.8854],
+    "test_phone": "+639171234572",
+    "test_email": "jojo.agent@example.com",
+    "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "dark"}
+  },
+  {
+    "id": "p-ana",
+    "platform": "android",
+    "profile": "New provider, 36, Manila, English (PH), owner of a small cleaning business creating a storefront.",
+    "goal": "Register a new partner business, complete onboarding and test-mode verification, create a service and weekly availability in the test city, and preview the storefront.",
+    "locale": "en-PH",
+    "geo": [14.5995, 120.9842],
+    "test_phone": "+639171234567",
+    "test_email": "ana.agent@example.com",
+    "business_name": "Ana's Agent Cleaning",
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "p-ben",
+    "platform": "android",
+    "profile": "Provider, 44, Davao, English (PH), larger text, dark mode, checks jobs, availability and wallet.",
+    "goal": "Exercise partner registration and provider management: business setup, service and schedule, job alerts, wallet and support; report layout and flow problems.",
+    "locale": "en-PH",
+    "geo": [7.1907, 125.4553],
+    "test_phone": "+639171234568",
+    "test_email": "ben.agent@example.com",
+    "business_name": "Ben's Agent Home Services",
+    "device": {"name": "Pixel 5, Android 12, 130% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.3, "theme": "dark"}
   }
 ]

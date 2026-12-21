@@ -155,6 +155,18 @@ jobs:
           path: ~/.npm
           key: npm-android-${{ hashFiles('**/package-lock.json') }}
           restore-keys: npm-android-
+      - name: Write Gotchu test env
+        if: startsWith(inputs.app_id, 'com.gotchu.')
+        env:
+          APP_DIR: ${{ inputs.source_repo != '' && format('src/{0}', inputs.app_dir) || inputs.app_dir }}
+          APP_ID: ${{ inputs.app_id }}
+          GOTCHU_CUSTOMER_ENV: ${{ secrets.GOTCHU_CUSTOMER_ENV }}
+          GOTCHU_PARTNER_ENV: ${{ secrets.GOTCHU_PARTNER_ENV }}
+        run: |
+          if [ "$APP_ID" = "com.gotchu.partner.v1" ]; then ENV_CONTENT="$GOTCHU_PARTNER_ENV"; else ENV_CONTENT="$GOTCHU_CUSTOMER_ENV"; fi
+          if [ -z "$ENV_CONTENT" ]; then echo "::error::Missing Gotchu env secret for $APP_ID"; exit 1; fi
+          printf '%s\n' "$ENV_CONTENT" > "$APP_DIR/.env"
+          echo "Wrote test .env for $APP_ID"
       - name: Build APK (any framework, log kept private)
         env:
           APP_DIR: ${{ inputs.source_repo != '' && format('src/{0}', inputs.app_dir) || inputs.app_dir }}

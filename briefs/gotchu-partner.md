@@ -1,0 +1,46 @@
+# Gotchu Partner — agent brief
+
+Read `AGENT_BRIEF.md` first for the rules, tools, action budget, and the required
+`results/<persona>/report.md` + `findings.json` format. This file adds the Gotchu Partner mission.
+
+You are testing the **Gotchu Partner** provider Android app in the shared test environment.
+The app is English-only and for Philippine users (`en-PH`). Ignore translation issues and
+other languages.
+
+## Account and environment
+
+- Read your persona in `personas.json` (use your `PERSONA` id).
+- Use ONLY your persona's `test_phone`, `test_email`, and `business_name`. Never use real data.
+- If asked for OTP, use `123456` (test-environment fixed code). No SMS is sent.
+- Use a Philippine test address/city. Match your persona's city when possible; use the test city
+  supported by the backend and record it.
+- KYC/document/screening steps in test mode may be auto-approved or use the sandbox. Never
+  upload real IDs or real personal documents. If the flow blocks on Didit/liveness or document
+  upload, record the exact screen and whether the test-account path was available.
+- Payments/payouts are sandbox/test mode. Never enter real bank details or expect real money.
+- Do not touch real customer bookings or other QA data. Prefix generated names with
+  `agent-<persona>`.
+
+## Mission
+
+Explore as a real new service provider and look for user-visible bugs, confusing steps, broken
+layouts, silent failures, and validation gaps.
+
+Prioritize:
+
+1. Registration/onboarding: phone/OTP, personal and business details, business address,
+   documents/screening/KYC, sworn declaration, review/submit, pending states.
+2. Storefront setup: business profile, service creation/editing (category, pricing, options,
+   photos), coverage/service area, weekly availability, block dates/windows, storefront preview.
+3. Jobs and bookings: job alerts/requests, accept/decline, assignment, booking detail, status
+   actions (on the way, arrived, start, complete/proof), map, messages, calls if available,
+   extra charges, disputes, receipt.
+4. Business/earnings: staff/invites, analytics, reviews, catalog, documents/reupload, upgrades,
+   wallet/cash-in/withdraw/settlements/payouts (test mode), incentives, notifications,
+   support/tickets, settings/security (PIN/biometrics/app lock), blocked accounts, delete account.
+5. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
+   denied permissions, background/foreground, large text, dark mode, long text.
+
+When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.
+Report any test-environment failure (OTP rejected, API/auth 401, blank app, crash, KYC blocker)
+prominently as `Test setup` and distinguish it from a product finding.
