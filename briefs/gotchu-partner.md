@@ -33,12 +33,21 @@ Prioritize:
 2. Storefront setup: business profile, service creation/editing (category, pricing, options,
    photos), coverage/service area, weekly availability, block dates/windows, storefront preview.
 3. Jobs and bookings: job alerts/requests, accept/decline, assignment, booking detail, status
-   actions (on the way, arrived, start, complete/proof), map, messages, calls if available,
-   extra charges, disputes, receipt.
-4. Business/earnings: staff/invites, analytics, reviews, catalog, documents/reupload, upgrades,
+   actions (on the way, arrived, start, complete/proof), map, messages, extra charges, disputes,
+   receipt.
+4. Calls + push (in scope, do not skip):
+   - TRTC calls: start a call from a booking/chat when the call action exists; check
+     microphone/camera permission prompts, call screen, mute/camera/speaker controls, end call,
+     and background/PiP behavior where visible. In a paired run, answer from the customer device
+     and verify the audio/answer state; note whether the other side was live if nobody answered.
+   - FCM push: check notification permission, background the app, verify a booking-alert/chat/
+     status push where possible, then tap the notification and verify routing. Check the
+     notifications screen and notification preferences. Distinguish "no push arrived" from "push
+     arrived but opened the wrong screen".
+5. Business/earnings: staff/invites, analytics, reviews, catalog, documents/reupload, upgrades,
    wallet/cash-in/withdraw/settlements/payouts (test mode), incentives, notifications,
    support/tickets, settings/security (PIN/biometrics/app lock), blocked accounts, delete account.
-5. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
+6. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
    denied permissions, background/foreground, large text, dark mode, long text.
 
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.

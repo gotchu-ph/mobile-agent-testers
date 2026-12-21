@@ -29,11 +29,20 @@ Prioritize:
    status/flow.
 2. Discovery and booking: home/search, provider profile, service details, options, address,
    schedule/availability, vouchers, checkout/payment (sandbox), success/failure states.
-3. Bookings: my bookings/activity, booking detail, tracking, chat, calls if available, receipt,
-   notifications, cancel/reschedule/extra charge/dispute paths where visible.
-4. Wallet, support/help, tickets, blocked accounts, settings: accessibility, notification
+3. Bookings: my bookings/activity, booking detail, tracking, receipt, cancel/reschedule/extra
+   charge/dispute paths where visible.
+4. Calls + push (in scope, do not skip):
+   - TRTC calls: start a call from chat/booking when the call action exists; check microphone/camera
+     permission prompts, call screen, mute/camera/speaker controls, end call, and failed/no-answer
+     handling. In a paired run, answer from the partner device and verify audio/answer state; note
+     whether the other side was live if nobody answered.
+   - FCM push: check notification permission, background the app, trigger a status/chat/booking
+     push where possible, then tap the notification and verify routing. Check the in-app
+     notifications screen and notification preferences too. Distinguish "no push arrived" from
+     "push arrived but opened the wrong screen".
+5. Wallet, support/help, tickets, blocked accounts, settings: accessibility, notification
    preferences, saved addresses, payment methods, language screen (English only), delete account.
-5. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
+6. Edge cases: invalid/partial inputs, double tap, back navigation, stale/empty/error states,
    denied permissions, background/foreground, large text, dark mode, long text.
 
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.

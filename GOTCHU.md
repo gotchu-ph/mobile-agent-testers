@@ -70,12 +70,14 @@ bash scripts/collect.sh <run_id>
 
 ## Known prerequisites / test data
 
-- Backend `%gcp-test` already enables test-account OTP (`GOTCHU_TEST_ACCOUNT_ENABLED=true`,
-  fixed code `123456`) for `+639171234567`..`+639171234572`, plus NextPay dev/sandbox tooling
-  and Didit sandbox KYC workflow.
-- Persona phones use that existing test-account whitelist. Expand the whitelist or clear test
-  accounts if you need fresh partner registrations every run; confirm partner screening/KYC
-  auto-approval in the test environment.
+- Backend `%gcp-test` enables test-account OTP (`GOTCHU_TEST_ACCOUNT_ENABLED=true`, fixed
+  code `123456`) for `+639171234567`..`+639171234592` after the backend test pipeline deploys.
+  Persona phones use the new tester batch: `c-pia` +639171234573, `c-jojo` +639171234574,
+  `p-ana` +639171234575, `p-ben` +639171234576. `+639171234577`..`+639171234592` are reserved
+  for additional personas/feature waves. Existing review numbers 567-572 remain valid.
+- NextPay dev/sandbox tooling is enabled in `%gcp-test` (payment is sandbox mode).
+- TRTC calls and FCM push are in scope: paired runs should test TRTC call start/answer/end and
+  booking/chat push notifications on the Android emulator with Google APIs.
 - For a paired customer ↔ partner booking, the customer needs the partner's generated business
   name or provider id. Use a staged run (partner stage first) and copy the value into the customer
   brief/prompt.
