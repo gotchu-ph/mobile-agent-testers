@@ -13,7 +13,9 @@ other languages.
 - Use ONLY your persona's `test_phone`, `test_email`, and `business_name`. Never use real data.
 - If asked for OTP, use `123456` (test-environment fixed code). No SMS is sent.
 - Use a Philippine test address/city. Match your persona's city when possible; use the test city
-  supported by the backend and record it.
+  supported by the backend and record it. The only seeded bookable provider is in
+  **City of Tacloban, Leyte** — the QA partner account. In a paired run use the provider name
+  given in the prompt.
 - KYC/documents: the emulator gallery is empty by default. Before the first upload, create
   synthetic test images inside the allowed tools:
   `adb shell screencap -p /storage/emulated/0/Pictures/test-doc-N.png` (one per slot, increment

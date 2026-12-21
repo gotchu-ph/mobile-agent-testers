@@ -17,6 +17,13 @@ other languages.
   and note the payment result. Never expect a real charge.
 - Locations should use your persona's city/coordinates and a Philippine address. Use a test
   address when free text is required.
+- Test data facts: the only seeded bookable provider is in **City of Tacloban, Leyte**.
+  Categories with no provider in your persona's city show "Not in your area" — that is
+  expected. For any booking/payment/cancellation test, add a Tacloban service address and
+  continue from there; still report empty/no-provider states in your persona's real city.
+- Test accounts persist between runs. If your account already has stale addresses, active
+  bookings or old profile data from an earlier run, use Settings → delete account and
+  register again with the same test phone before testing (record that path too).
 
 ## Mission
 
