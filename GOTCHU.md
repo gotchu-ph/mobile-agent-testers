@@ -52,14 +52,14 @@ gh workflow run agent-testers.yml \
   -f app_dir=. -f app_id=com.gotchu.mobile.v1 \
   -f android_personas=c-pia,c-jojo -f ios_personas=none \
   -f brief=briefs/gotchu-customer.md \
-  -f model=opencode:opencode-go/<vision-model>
+  -f model=opencode:opencode-go/deepseek-v4.1-flash
 
 gh workflow run agent-testers.yml \
   -f source_repo=gotchu-ph/gotchu-partner-mobile \
   -f app_dir=. -f app_id=com.gotchu.partner.v1 \
   -f android_personas=p-ana,p-ben -f ios_personas=none \
   -f brief=briefs/gotchu-partner.md \
-  -f model=opencode:opencode-go/<vision-model>
+  -f model=opencode:opencode-go/deepseek-v4.1-flash
 ```
 
 Collect each run on this PC (Git Bash):
