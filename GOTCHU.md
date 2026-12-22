@@ -69,6 +69,26 @@ Collect each run on this PC (Git Bash):
 bash scripts/collect.sh <run_id>
 ```
 
+## Skip the Android build (reuse a previous APK)
+
+Every dispatch builds the app from scratch (~12 min). When only the backend, briefs or
+personas changed, reuse the artifact of a previous run from this repo:
+
+```bash
+gh workflow run agent-testers.yml \
+  -f source_repo=gotchu-ph/gotchu-partner-mobile -f app_dir=. \
+  -f app_id=com.gotchu.partner.v1 -f android_personas=p-ana,p-ben \
+  -f ios_personas=none -f brief=briefs/gotchu-partner.md \
+  -f reuse_run_id=<previous_run_id>
+```
+
+`build-android` is skipped and the `app-android` artifact is downloaded from that run.
+The workflow refuses a stale artifact: `build-meta.json` must name the same `source_repo`
+and `app_id`, and the build commit must equal the source repo's current commit for `ref`
+(empty = default branch). If the app repo moved since that run, drop `reuse_run_id` to
+rebuild. Artifacts are kept 3 days, so only recent runs can be reused. Runs dispatched
+before this feature existed have no `build-meta.json` and cannot be reused.
+
 ## Known prerequisites / test data
 
 - Backend `%gcp-test` enables test-account OTP (`GOTCHU_TEST_ACCOUNT_ENABLED=true`, fixed

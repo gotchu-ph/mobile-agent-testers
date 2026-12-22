@@ -50,6 +50,9 @@ on:
       ref:
         description: Branch, tag or full SHA of the app repo (empty = default branch)
         default: ""
+      reuse_run_id:
+        description: "Optional: workflow run id in this repo whose app-android artifact should be reused (skips the Android build; verified against the source repo's current commit for ref/app_id)"
+        default: ""
       brief:
         description: Agent brief file
         default: AGENT_BRIEF.md
@@ -127,7 +130,7 @@ jobs:
 
   build-android:
     needs: plan
-    if: needs.plan.outputs.android != '[]'
+    if: needs.plan.outputs.android != '[]' && inputs.reuse_run_id == ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     outputs:
@@ -183,9 +186,13 @@ jobs:
           SOURCE: ${{ inputs.source_repo || github.repository }}
           REF: ${{ inputs.ref }}
           COMMIT: ${{ steps.app_source.outputs.commit || github.sha }}
+          APP_ID: ${{ inputs.app_id }}
         run: |
           SHA=$(sha256sum app.apk | cut -d' ' -f1)
           echo "apk_sha256=$SHA" >> "$GITHUB_OUTPUT"
+          mkdir -p out
+          printf '{"source":"%s","ref":"%s","commit":"%s","app_id":"%s","apk_sha256":"%s"}\n' \
+            "$SOURCE" "$REF" "$COMMIT" "$APP_ID" "$SHA" > out/build-meta.json
           echo "Android app: $SOURCE ${REF:-default branch} at $COMMIT, APK SHA-256 $SHA" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Encrypt APK
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
@@ -257,6 +264,11 @@ jobs:
 
   android:
     needs: [plan, build-android]
+    # Run when the build succeeded, or when the build was skipped for a verified reused artifact.
+    if: >-
+      always() && needs.plan.outputs.android != '[]' &&
+      (needs.build-android.result == 'success' ||
+       (needs.build-android.result == 'skipped' && inputs.reuse_run_id != ''))
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -267,8 +279,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }   # no token in .git/config: the agent reads text the app wrote
-      - uses: actions/download-artifact@v4
+      - name: Download APK (this run)
+        if: inputs.reuse_run_id == ''
+        uses: actions/download-artifact@v4
         with: { name: app-android }
+      - name: Download APK (reused run)
+        if: inputs.reuse_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: app-android
+          run-id: ${{ inputs.reuse_run_id }}
+          github-token: ${{ github.token }}
+      - name: Verify reused APK matches source
+        if: inputs.reuse_run_id != ''
+        env:
+          SOURCE_REPO: ${{ inputs.source_repo }}
+          REF: ${{ inputs.ref }}
+          APP_ID: ${{ inputs.app_id }}
+          SOURCE_REPO_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
+          REUSE_RUN_ID: ${{ inputs.reuse_run_id }}
+        run: python3 scripts/android/verify_reused_apk.py
+      - name: Read APK metadata
+        id: apkmeta
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          meta = json.load(open("build-meta.json"))
+          print(f"commit={meta['commit']}")
+          print(f"sha256={meta['apk_sha256']}")
+          PY
       - name: Decrypt APK
         env: { ARTIFACT_PASSPHRASE: "${{ secrets.ARTIFACT_PASSPHRASE }}" }
         run: openssl enc -d -aes-256-cbc -pbkdf2 -in app.apk.enc -out app.apk -pass env:ARTIFACT_PASSPHRASE
@@ -386,7 +425,7 @@ jobs:
           REPLAY_PARAMS: ${{ inputs.replay_traces != '' && secrets.REPLAY_PARAMS || '' }}
           APP_SOURCE: ${{ inputs.source_repo || github.repository }}
           APP_REF: ${{ inputs.ref }}
-          APP_COMMIT: ${{ needs.build-android.outputs.app_commit }}
+          APP_COMMIT: ${{ steps.apkmeta.outputs.commit }}
         with:
           api-level: ${{ matrix.api }}
           target: google_apis
