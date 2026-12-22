@@ -91,3 +91,15 @@ prominently as `Test setup` and distinguish it from a product finding.
 - Service Listings: each service card must show visible Hide/Show and Delete actions, and the service name/price must not overlap or break mid-word at 130% font.
 - Business Profile: the full Description text must be readable/scrollable at 130% font.
 - On Booking Details / Summary / Provider Profile, scroll to the very end at your font scale and confirm the last content can sit clear above sticky footers; only report overlap if it still cannot be scrolled clear.
+
+## Pass 12 checks (security + polish)
+
+- Dark theme is explicitly deferred by the owner; do not file dark mode this pass.
+- Security (Settings -> Security & Password): set up a non-weak 6-digit PIN - use `284913` (OTP stays `123456`; predictable PINs like `123456`, `000000`, `121212`, `112233` are rejected). Enable biometrics if supported and App-launch lock. Wrong PIN 3 times shows a persisted lockout countdown (survives restart); Forgot PIN clears PIN/biometrics/app lock/lockout and signs out to OTP. Turning off App-launch lock or biometrics requires auth; cancelling keeps it on.
+- With a PIN/biometrics configured, Wallet tab, cash-in, withdraw, settlements, wallet transaction details, linked payout accounts, payout receipts, completed-booking settlement summary, and Home earnings figures require unlock or are masked (`••••••` until tapped). Withdrawal/payout changes/staff/sworn/delete still require fresh auth. Linked payouts and masked Home earnings must not expose data behind the lock. Cancelling auth must leave no change. Relock after >5 min background; no prompt loop on `inactive -> active`. Lock screen hides booking alerts, request sheets, call overlays and pushes.
+- Service Listings: Hide/Show/Delete actions sit inside the same rounded card footer, are >=48dp and readable; card description/name wraps without mid-word cut or overlap at 130%.
+- Storefront preview: description wraps with a clean View more, back/more-options buttons are >=48dp labelled, and the preview footer/banner clears the bottom nav at 130% even when it wraps to two lines.
+- Business Profile: "Maximum file size: 5 MB." sits below the Change/Add photo button and stays readable at 130%; profile/cover photo helpers wrap.
+- Scheduling: weekday labels (e.g. Wednesday) stay on one line, day label + Switch and start/end time controls are responsive/48dp; block-date shows "Select a date" inline, clears errors on edit, disables Add with a visible hint; block-window clears stale errors on edit and shows disabled hints.
+- Coverage: checkbox rows and Clear actions are >=48dp; search clear control is >=48dp. Jobs: month arrows and day cells are >=48dp with Previous month / Next month labels; filter chips are >=48dp. Onboarding Next/Get started remain >=48dp.
+- Clean fixture: QA provider cover/avatar/tagline/empty review should be clean. If screenshots still show `Plumber Plumber Plumber` or empty review text, note it as fixture/test setup, not a code defect (empty review text is hidden and initials fallback is in app).
