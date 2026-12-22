@@ -76,11 +76,6 @@ on:
         description: "Experimental, Android: after each agent, replay its path on the same phone with no model (docs/replay.md)"
         type: boolean
         default: false
-      map:
-        description: "Experimental, Android: map every screen. robot = no model, free; robot+agent = an agent only for the forms the robot could not pass; robot+haiku = the same, Haiku first and your model only if Haiku opens nothing new; changes = no model, what changed since traces/<app>/map.json, and the kept traces of replay_traces replayed once (docs/dashboard.md). Use one persona: its phone settings are kept"
-        type: choice
-        options: [none, robot, robot+agent, robot+haiku, changes]
-        default: none
       replay_traces:
         description: "Experimental, Android: no agent. Replays the traces kept in this folder (<folder>/<persona>/*.trace.json) on each persona's phone, with no model (docs/replay.md)"
         default: ""
@@ -417,7 +412,6 @@ jobs:
           BLOCK_HOSTS: ${{ inputs.block_hosts }}
           RECORD_VIDEO: ${{ inputs.record_video }}
           REPLAY_PATH: ${{ inputs.replay_path }}
-          MAP: ${{ inputs.map }}
           REPLAY_TRACES: ${{ inputs.replay_traces }}
           REPLAY_TIMES: ${{ inputs.replay_times }}
           REPAIR: ${{ inputs.repair }}
