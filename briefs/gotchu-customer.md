@@ -29,7 +29,16 @@ other languages.
   as a product defect. KYC screens/status can still be inspected from Profile/verification
   entry points if reachable.
 - The emulator clock may run in UTC while booking/activity timestamps are formatted in
-  Asia/Manila (UTC+8). Compare with that timezone and do not report the +8h difference as a bug.
+  Asia/Manila (UTC+8). Compare with that timezone and do not report the +8h difference as a
+  bug. The status bar is 12-hour: "4:13" means 16:13 UTC, so 16:13Z + 8h = 12:13 AM next day
+  in Manila; an Activity time like 12:13 AM is correct for a 4:13 PM status-bar clock.
+- Service Notes accepts long text on the backend with no 100-character limit; if typing
+  appears to stop early, re-check with slower input/paste before reporting truncation.
+- Search typed results are coverage-scoped to the first saved addresses: far-away providers
+  should not appear under Matched Services/Providers. No-query Popular Services/Top Providers
+  may still backfill providers from other areas by design; do not report that as an error.
+  If a far-away provider appears in typed results, record the account's saved addresses and
+  distance.
 - All personas share the seeded QA provider (Gab Tubero) and run concurrently. Existing
   bookings plus the provider's 30-minute buffer can make nearby times unavailable even inside
   the published store hours (e.g. a 10:00 AM booking blocks 9:00 AM). Pick an offered slot or
