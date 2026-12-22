@@ -70,8 +70,16 @@ Prioritize:
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.
 Hard budget rule: reserve the final actions for the report. After at most ~90 tool calls (or
 when the flow is mostly tested), stop exploring and write `results/<persona>/report.md` +
-`findings.json` immediately. Never let the turn limit end the run without a report — an
+`findings.json` immediately. Never let the turn limit end the run without a report - an
 unfinished report is worse than fewer screens covered. Do not re-verify the same screen more
 than twice.
 Report any test-environment failure (OTP rejected, API/auth 401, blank app, crash, KYC blocker)
 prominently as `Test setup` and distinguish it from a product finding.
+
+## Regression checks for this build
+
+- On the OTP screen type all 6 digits quickly in one go (and try paste/autofill); no digit may be dropped.
+- Add Service: when only one category is available it must be selected automatically; tapping "Add service" with missing fields must show a clear message instead of silently doing nothing.
+- Service Listings: each service card must show visible Hide/Show and Delete actions, and the service name/price must not overlap or break mid-word at 130% font.
+- Business Profile: the full Description text must be readable/scrollable at 130% font.
+- On Booking Details / Summary / Provider Profile, scroll to the very end at your font scale and confirm the last content can sit clear above sticky footers; only report overlap if it still cannot be scrolled clear.

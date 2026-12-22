@@ -72,8 +72,18 @@ Play the persona, don't just describe it:
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.
 Hard budget rule: reserve the final actions for the report. After at most ~90 tool calls (or
 when the flow is mostly tested), stop exploring and write `results/<persona>/report.md` +
-`findings.json` immediately. Never let the turn limit end the run without a report — an
+`findings.json` immediately. Never let the turn limit end the run without a report - an
 unfinished report is worse than fewer screens covered. Do not re-verify the same screen more
 than twice.
 Report any test-environment failure (OTP rejected, API/auth 401, blank app, crash) prominently
 as `Test setup` and distinguish it from a product finding.
+
+## Regression checks for this build
+
+- On the OTP screen type all 6 digits quickly in one go (and try paste/autofill); no digit may be dropped.
+- If you try Settings -> Delete account: the confirmation field/error must be visible, and delete must succeed or show a specific reason (not generic "Please try again").
+- On Booking Details / Summary / Provider Profile, scroll to the very end at your font scale and confirm the last content can sit clear above the sticky Next/Estimated Total footer. Only report overlap if it still cannot be scrolled clear.
+- The voucher total / grand total on Summary must be fully readable above the footer.
+- After paying, open Activity: the booking card should show the current status (e.g. Awaiting Provider), not "Payment Pending".
+- Provider card distance should be local to the Tacloban service address (not hundreds of km).
+- Onboarding "Browse as guest" must show the full label.
