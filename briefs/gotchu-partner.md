@@ -35,6 +35,14 @@ other languages.
   test phone — fresh registrations are auto-approved. Record the delete/re-register path as
   part of your edge-case coverage.
 - Payments/payouts are sandbox/test mode. Never enter real bank details or expect real money.
+- The `test-doc-N.png` files created with `screencap` are screenshots of the app. Never pick them
+  (or any app screenshot) as the Business Profile cover image or a service image: the app shows
+  the chosen image verbatim, so a screenshot of an app form looks like ghost/overlapping UI.
+  That is a Test setup artifact, not a product bug. For cover-image checks use a clean non-app
+  image (e.g. capture the device home screen or draw a solid-color PNG with available tools).
+- Test-phone workspaces may already contain QA fixture / auto-approved profile fields from an
+  earlier run. Confirm values came from your own actions before reporting prefilled data as a
+  product defect.
 - Do not touch real customer bookings or other QA data. Prefix generated names with
   `agent-<persona>`.
 

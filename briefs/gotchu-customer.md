@@ -28,6 +28,8 @@ other languages.
   after delete therefore skips the KYC prompt by design; do not report the missing KYC prompt
   as a product defect. KYC screens/status can still be inspected from Profile/verification
   entry points if reachable.
+- The emulator clock may run in UTC while booking/activity timestamps are formatted in
+  Asia/Manila (UTC+8). Compare with that timezone and do not report the +8h difference as a bug.
 
 ## Mission
 
