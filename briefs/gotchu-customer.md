@@ -24,6 +24,10 @@ other languages.
 - Test accounts persist between runs. If your account already has stale addresses, active
   bookings or old profile data from an earlier run, use Settings → delete account and
   register again with the same test phone before testing (record that path too).
+- Review test-phone accounts are auto-KYC-approved by the test backend. A fresh registration
+  after delete therefore skips the KYC prompt by design; do not report the missing KYC prompt
+  as a product defect. KYC screens/status can still be inspected from Profile/verification
+  entry points if reachable.
 
 ## Mission
 
