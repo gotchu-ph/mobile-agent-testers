@@ -33,7 +33,9 @@ other languages.
 - All personas share the seeded QA provider (Gab Tubero) and run concurrently. Existing
   bookings plus the provider's 30-minute buffer can make nearby times unavailable even inside
   the published store hours (e.g. a 10:00 AM booking blocks 9:00 AM). Pick an offered slot or
-  "Earliest available" instead of reporting a store-hours contradiction.
+  "Earliest available" instead of reporting a store-hours contradiction. If a slot offered in
+  the picker is rejected after Next because another concurrent booking landed in the buffer
+  window, pick a newly offered slot; the stale slot should clear and availability refetch.
 - If a Summary total/grand total is below the fold or clipped at first view, swipe to scroll
   to the end first; only report clipping if end-of-scroll still leaves it under the footer.
 
