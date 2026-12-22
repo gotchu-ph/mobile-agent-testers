@@ -70,5 +70,10 @@ Play the persona, don't just describe it:
   booking, cancel it close to the scheduled time and compare the penalty.
 
 When a step is blocked, note the exact screen and what you tried. Do not loop; finish the report.
+Hard budget rule: reserve the final actions for the report. After at most ~90 tool calls (or
+when the flow is mostly tested), stop exploring and write `results/<persona>/report.md` +
+`findings.json` immediately. Never let the turn limit end the run without a report — an
+unfinished report is worse than fewer screens covered. Do not re-verify the same screen more
+than twice.
 Report any test-environment failure (OTP rejected, API/auth 401, blank app, crash) prominently
 as `Test setup` and distinguish it from a product finding.
