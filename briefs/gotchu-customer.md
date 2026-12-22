@@ -38,6 +38,14 @@ other languages.
   window, pick a newly offered slot; the stale slot should clear and availability refetch.
 - If a Summary total/grand total is below the fold or clipped at first view, swipe to scroll
   to the end first; only report clipping if end-of-scroll still leaves it under the footer.
+- Chat unlocks after the provider accepts any booking (Booking Details shows a hint while
+  Awaiting Provider). Consultation call gating is consultation-only: audio opens from 10
+  minutes before the slot during PREPARATION, video during IN_PROGRESS; chat opens after
+  acceptance for all types and accepted home-service bookings may show voice call in chat.
+  Do not report missing chat/call actions on Awaiting Provider bookings as defects.
+- On the booking Scan-to-Pay QR, the DEV TOOLS sandbox pill works (other personas completed
+  failure/success on the same build). If a tap seems to do nothing, re-read the latest
+  screenshot and retry the box centre; do not report as a product bug.
 
 ## Mission
 
