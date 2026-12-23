@@ -142,3 +142,28 @@ as `Test setup` and distinguish it from a product finding.
 - 130% font: Home recent-bookings empty helper must clear the bottom nav; registration first fields/last fields must scroll clear of footers/keyboard at 100/115/130%; Delete account's primary button/hint must stay above the keyboard (tap hits the button, not a keyboard suggestion); Verify code title must not clip; popular-service cards and All Services category labels must wrap cleanly.
 - Touch targets (app-owned controls >=48dp + named): Continue/Back, header back/help/copy, Browse as guest, Terms/Privacy links, legal modal Close/tabs/footer, Current/History tabs, booking filters, booking footer receipt/Rebook/More, Delete account/success Done and blocker links, View all services, voucher Remove/See all. Filled buttons may be 48px tall; compact chips/icon controls should keep their visual size inside a transparent target (report if a control looks puffy or overlaps).
 - Dark theme remains deferred; do not file dark-mode issues.
+
+## Pass 14 frozen verification matrix (mandatory, final pass)
+
+Pass 14 is the final fix pass. Report **every** row below in `report.md` under a "Pass 14 matrix" section. Each row must state PASS/FAIL, list the screenshot ID(s), and for controls include the `screen.py` measured width x height bounds in dp. A missing row fails the rerun. If a row fails, report the real product defect; do not skip rows to save budget. Dark mode and native Android date-picker day cells are the only excluded findings. Touch-target pass bar is measured >=48dp (controls are built with 50px minimums; do not report 50px controls as undersized). Pass 14 supersedes conflicting older notes above (e.g. "Download QR" is now "Share QR", and "More options" is not expected anywhere).
+
+| ID | Screen | Check |
+|----|--------|-------|
+| C01 | Sign in | Empty and short number show inline messages; Continue visible and tappable above numeric keyboard at 130% on small phone; phone field + Continue >=48dp. |
+| C02 | Verify code | 6-digit single-shot accepted; title not clipped at 130%; Back/Continue >=48dp. |
+| C03 | Onboarding - Your location | Zip field reachable/clear of sticky footer on first view; Back/Continue >=48dp. |
+| C04 | Onboarding - How did you find us | Continue with none selected shows inline/banner validation (not silent); option rows >=48dp; referral paste >=48dp. |
+| C05 | Onboarding/Browse guest/legal | Browse as guest label visible + 48dp; Terms/Privacy links 48dp; legal modal Close/tabs/footer 48dp; scroll-to-end state works. |
+| C06 | Home | Recent-bookings empty helper clears bottom nav at 130%; search field/clear/guide >=48dp; popular service cards + All Services labels wrap cleanly; How booking works >=48dp. |
+| C07 | Provider profile | Featured service card tap shows visible selected state + checked semantics and helper copy matches; Select Provider footer 48dp; description has View more/less with descriptive labels; no UUID/raw error; unreachable provider shows friendly message + Retry/Back, no select/book footer. |
+| C08 | When & where | Date/time picker button visible/tappable above footer on first view at 130%; mode buttons, clear selection, reminder chips >=48dp; calendar day cells 48dp (app-owned); Next/Back 48dp. |
+| C09 | Booking Details | Service Address wraps/full readable; Edit links >=48dp; notes/fields keyboard clear; Rebook stale provider honest dialog; footer receipt/Rebook/More >=48dp. |
+| C10 | Summary | Invalid voucher error visible adjacent to input (no hunting/scroll); valid voucher applies; resume draft returns to saved step; changing schedule preserves voucher or shows explicit removal notice; payment method shows service + provider name; totals clear of footer. |
+| C11 | Payment / QR | QR Share (formerly Download QR) label clearly says Share and opens share sheet; refund disclosure readable; controls >=48dp. |
+| C12 | Cancel booking | Selecting reason does not prefill free-text note; sheet actions >=48dp. |
+| C13 | Activity / Bookings | Tabs All/Bookings, Mark all read, Open activity guide, filters, service reminder chips, View receipt/show all >=48dp; awaiting provider status correct. |
+| C14 | Wallet | Add funds to wallet >=48dp; wallet controls clear. |
+| C15 | Registration/address | First/last fields + Save/Back footer clear of keyboard; New address save above IME; zip field visible; fields/chips/dropdowns >=48dp. |
+| C16 | Settings/Delete account | Delete account primary/hint above keyboard; success Done/blocker links >=48dp. |
+
+Fixture/input note: use the seeded Tacloban QA provider for booking/payment/cancellation paths, sandbox payments only, and the persona's saved addresses/geo as before. Customer build must record the installed commit SHA in the report.

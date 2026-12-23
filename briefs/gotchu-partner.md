@@ -113,3 +113,27 @@ prominently as `Test setup` and distinguish it from a product finding.
 - Uploaded documents: Personal ID / review document labels must never show signed URL query strings (`GoogleAccessId`), storage paths, or UUID filenames; use friendly names or "Uploaded photo"/"Uploaded document".
 - Touch targets (app-owned controls >=48dp + named): onboarding Next/Get started, guest Continue/legal links, registration options, footer buttons, Edit/View links, Change via support ticket, document Remove/Replace/Retry, Service Listings Hide/Show/Delete, weekday row switches (whole row toggles; inner switch not a second node), block-date Remove and modal actions, coverage checkboxes/Clear, Jobs filters/day cells/arrows, preview Back/More/View all, Cash In/Withdraw quick picks, Day/Week/Month, header Help/notifications/settings/back, Add Service inputs/chips. Filled buttons may be 48px tall; compact controls should keep their visual size inside a transparent target. Native Android date-picker dialog day cells are platform-owned; note as exception if flagged.
 - Dark theme remains deferred; do not file dark-mode issues. If old ghost-UI screenshots/description still appear in the test workspace, report as `Test setup`/fixture residue, not product code.
+
+## Pass 14 frozen verification matrix (mandatory, final pass)
+
+Pass 14 is the final fix pass. Report **every** row below in `report.md` under a "Pass 14 matrix" section. Each row must state PASS/FAIL, list the screenshot ID(s), and for controls include the `screen.py` measured width x height bounds in dp. A missing row fails the rerun. If a row fails, report the real product defect; do not skip rows to save budget. Dark mode, native Android date-picker day cells, and fixture residue are the only excluded findings. Touch-target pass bar is measured >=48dp (controls are built with 50px minimums; do not report 50px controls as undersized). Pass 14 supersedes conflicting older notes above: Storefront preview "More options" is removed (only Back), and Add Service asks one confirmation with consistent "service" wording.
+
+| ID | Screen | Check |
+|----|--------|-------|
+| P01 | Sign in | Empty Continue runs validation and shows inline message + focuses number; valid-number error for short; phone field/Continue >=48dp. |
+| P02 | Registration business/service | Empty Continue shows inline errors + banner and focuses business name; category/options >=48dp; no silent tap. |
+| P03 | Required documents | Upload image/PDF >=48dp; uploaded preview named "<Document> preview"; Remove/Replace/Retry >=48dp; friendly labels no URLs/UUIDs; Personal ID camera path. |
+| P04 | Review/legal | Legal rows/links/modals and Continue/Back >=48dp; scroll-to-end works; focus state. |
+| P05 | Home / checklist | Progress + remaining label + rendered rows agree: all required rows complete => 100% and All set; partial (e.g. 4/5) shows the missing required row first; guide Skip/Next/Done >=48dp; Replay launch checklist guide 48dp. |
+| P06 | Business tab | Extra charges action label + chevron stays one tidy row at 130%; cards/links >=48dp. |
+| P07 | Storefront preview | Header title/tagline/location readable over pure white AND busy light cover (solid dark band/panel); More options button removed; Back 48dp; service description View more/less works; tagline truncates; Verified badge no overlap; View all >=48dp. |
+| P08 | Business Profile | Tagline/description/location fields >=48dp; Change via support ticket >=48dp; image/cover controls >=48dp; Save above system bar; description toggle if truncated. |
+| P09 | Settings/profile tours | Security reminder Dismiss + tour buttons Skip/Next/Done >=48dp; Settings tour runs; replay checklist guide. |
+| P10 | Scheduling - booking hours | Each weekday is exactly one named accessible switch row >=48dp with checked state; no inner unnamed node; time buttons >=48dp. |
+| P11 | Scheduling - blocked dates/windows | Block-date note/inputs/select date/Add/Remove/modal actions >=48dp; block-window day/times/note >=48dp; conflict buffer/duration inputs >=48dp. |
+| P12 | Jobs | Previous/Next month named 48dp; day cells 48dp app-owned (native date picker note as platform exception); month change updates Selected day + empty state (Dec 23 -> Nov 23; Jan 31 -> Feb 28/29); filters >=48dp. |
+| P13 | Service Listings / Add Service | Name/price/duration/option inputs >=48dp; Remove image 21->48, Group required toggle row >=48dp, Remove group/option >=48dp; option editor fields >=48dp; pristine Cancel closes immediately; saving asks one confirmation with consistent "service" wording. |
+| P14 | Storefront preview actions/header targets | Preview header Back and bottom actions >=48dp; header contrast over light cover; no More options dead control. |
+| P15 | Wallet | Cash In/Withdraw quick picks, Day/Week/Month, inputs >=48dp; header Help/notifications/settings >=48dp. |
+
+Fixture/input note: p-ben's workspace was reset on 2026-12-23 (clean non-screenshot avatar/cover/listing images and complete description) via `_docs/mobile-agent-testers-fixture-cleanup-pass-14.sql`; still do not upload app screenshots as cover/service images. Record the installed partner commit SHA in the report.
