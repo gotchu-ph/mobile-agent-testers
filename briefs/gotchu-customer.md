@@ -145,7 +145,7 @@ as `Test setup` and distinguish it from a product finding.
 
 ## Pass 14 frozen verification matrix (mandatory, final pass)
 
-Pass 14 is the final fix pass. Report **every** row below in `report.md` under a "Pass 14 matrix" section. Each row must state PASS/FAIL, list the screenshot ID(s), and for controls include the `screen.py` measured width x height bounds in dp. A missing row fails the rerun. If a row fails, report the real product defect; do not skip rows to save budget. Dark mode and native Android date-picker day cells are the only excluded findings. Touch-target pass bar is measured >=48dp (controls are built with 50px minimums; do not report 50px controls as undersized). Pass 14 supersedes conflicting older notes above (e.g. "Download QR" is now "Share QR", and "More options" is not expected anywhere).
+Pass 14 is the final fix pass. Report **every** row below in `report.md` under a "Pass 14 matrix" section. Each row must state PASS/FAIL, list the screenshot ID(s), and for controls include the `screen.py` measured width x height bounds in dp. A missing row fails the rerun. If a row fails, report the real product defect; do not skip rows to save budget. Dark mode and native Android date-picker controls are the only excluded findings: the Material date-picker dialog (day cells, month/year and selected-date header, Cancel/Confirm buttons) is platform-native; only in-app controls are in scope. Touch-target pass bar is measured >=48dp (controls are built with 52px targets where needed; do not report 50px+ controls as undersized). Pass 14 supersedes conflicting older notes above (e.g. "Download QR" is now "Share QR", and "More options" is not expected anywhere).
 
 | ID | Screen | Check |
 |----|--------|-------|
