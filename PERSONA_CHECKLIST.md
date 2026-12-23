@@ -49,3 +49,47 @@ Phase 3 canceller:
 - [ ] Job alerts (if a booking targets this provider), accept/decline
 - [ ] Wallet/cash-in (sandbox), payouts, earnings
 - [ ] Support tickets, settings/security (PIN/lock)
+
+## Pass 15 new wave (phones 578-585, OTP 123456)
+
+## c-troll — customer spam + Rush (Tacloban, Pixel 6, 100%, light, 578)
+- [ ] Spam caps: ~5 OTP resends, 6 wrong OTP, 10 voucher applies, 5 repeated submits
+- [ ] Stop at first lockout/rate-limit; record exact message and recovery
+- [ ] Find Carlo's Rush Home Fix via Rush; book earliest slot (expected Awaiting Provider)
+- [ ] Sandbox pay if needed, cancel in-app, record refund/penalty/state
+
+## p-troll — partner spam (Cebu, Pixel 7, 100%, light, 579)
+- [ ] Fresh workspace Troll's Agent Stress Test
+- [ ] Spam caps: ~5 OTP resends, 6 wrong OTP, 5 withdraw/submit, 5 rapid repeats
+- [ ] Stop at first lockout; report duplicate/silent failures
+
+## c-hacker — customer black-box security (Manila, Pixel 6, 100%, dark, 580)
+- [ ] Own account/device/ADB only; no API/DB/cloud/other accounts
+- [ ] App-lock/PIN bypass, back/deep-link leaks, malformed/long input
+- [ ] Repeated auth/OTP, dev-tools exposure, stale session, notification/clipboard privacy
+- [ ] Report exact repro/screenshots/impact vs intentional test tooling
+
+## p-hacker — partner black-box security (Manila, Pixel 7, 100%, dark, 581)
+- [ ] Fresh workspace Hacker's Agent Security Test; own account only
+- [ ] App-lock/PIN bypass, back/deep-link leaks, malformed/long input
+- [ ] Repeated auth/OTP, dev-tools exposure, stale session, notification/clipboard privacy
+- [ ] Restricted payout/staff/staff-invite actions; report repro/impact
+
+## c-ron — plain-English customer (Lipa City, Pixel 5, 115%, light, 582)
+- [ ] Complete one booking end to end with sandbox payment
+- [ ] Report jargon, unclear errors, hidden next steps, labels to guess
+
+## p-rod — plain-English partner (Iloilo City, Pixel 5, 115%, light, 583)
+- [ ] Fresh/working workspace Rod's Agent Home Services
+- [ ] Complete one core management task (profile/service/availability/wallet)
+- [ ] Report jargon, unclear errors, hidden next steps
+
+## c-rosa — fresh customer, small phone 130% (Tacloban, Nexus 5, light, 584)
+- [ ] Fresh registration (auto-KYC expected)
+- [ ] Complete one booking with sandbox pay (p-carlo if offered, else seeded provider)
+- [ ] Note cut/hidden text, keyboard/footer issues, unclear labels
+
+## p-carlo — fresh available provider (Tacloban, Pixel 6, 100%, light, 585)
+- [ ] Fresh workspace Carlo's Rush Home Fix; clean storefront/service
+- [ ] Publish weekly availability covering current/next Manila-time window
+- [ ] Leave clean and AVAILABLE for c-troll Rush booking (no delete/pause)

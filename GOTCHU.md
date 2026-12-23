@@ -89,13 +89,38 @@ and `app_id`, and the build commit must equal the source repo's current commit f
 rebuild. Artifacts are kept 3 days, so only recent runs can be reused. Runs dispatched
 before this feature existed have no `build-meta.json` and cannot be reused.
 
+## Pass 15 wave (new 4+4 personas)
+
+Additive roster in `personas.json`: customer `c-troll,c-hacker,c-ron,c-rosa`;
+partner `p-carlo,p-troll,p-hacker,p-rod`. Pass 15 checks live in the briefs and
+supersede the Pass 14 matrix for these 8 only.
+
+Dispatch order (reuse candidate runs: customer `51267031058`, partner
+`51264018248`; verify artifacts are still within 3 days and source HEAD matches
+the pinned build commit before reuse, otherwise rebuild):
+1. `p-carlo` alone on partner, confirm storefront/service/availability live.
+2. `c-troll` alone on customer, find `Carlo's Rush Home Fix` via Rush, book
+   (expected Awaiting Provider), sandbox-pay if required, cancel in-app.
+3. Batch 3a: `c-ron` + partner `p-troll,p-hacker,p-rod`.
+4. Batch 3b: `c-rosa,c-hacker`.
+
+```bash
+gh workflow run agent-testers.yml \
+  -f source_repo=gotchu-ph/gotchu-partner-mobile -f app_dir=. \
+  -f app_id=com.gotchu.partner.v1 -f android_personas=p-carlo \
+  -f ios_personas=none -f brief=briefs/gotchu-partner.md \
+  -f reuse_run_id=51264018248
+```
+
 ## Known prerequisites / test data
 
 - Backend `%gcp-test` enables test-account OTP (`GOTCHU_TEST_ACCOUNT_ENABLED=true`, fixed
   code `123456`) for `+639171234567`..`+639171234592` after the backend test pipeline deploys.
-  Persona phones use the new tester batch: `c-pia` +639171234573, `c-jojo` +639171234574,
-  `p-ana` +639171234575, `p-ben` +639171234576. `+639171234577`..`+639171234592` are reserved
-  for additional personas/feature waves. Existing review numbers 567-572 remain valid.
+  Persona phones use the tester batch `+639171234573`..`+639171234592`.
+  Pass 14: `c-pia` 573, `c-jojo` 574, `p-ana` 575, `p-ben` 576, `c-hesitant` 577.
+  Pass 15 new wave: `c-troll` 578, `p-troll` 579, `c-hacker` 580, `p-hacker` 581,
+  `c-ron` 582, `p-rod` 583, `c-rosa` 584, `p-carlo` 585.
+  Existing review numbers 567-572 remain valid. `586`-`592` stay reserved.
 - NextPay dev/sandbox tooling is enabled in `%gcp-test` (payment is sandbox mode).
 - TRTC calls and FCM push are in scope: paired runs should test TRTC call start/answer/end and
   booking/chat push notifications on the Android emulator with Google APIs.

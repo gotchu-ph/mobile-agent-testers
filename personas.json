@@ -271,5 +271,97 @@
     "test_phone": "+639171234577",
     "test_email": "hesitant.agent@example.com",
     "device": {"name": "Pixel 7, Android 14, 115% font", "profile": "pixel_7", "android_api": 34, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "c-troll",
+    "platform": "android",
+    "profile": "Stress-tester, 24, Tacloban, English (PH), taps and submits rapidly, double-taps buttons and replays actions to see if the app holds up.",
+    "goal": "Spam customer buttons/actions up to the allowed caps to test rate limiting and validation; then find the available partner Carlo's Rush Home Fix via Rush, book as soon as possible, sandbox-pay if needed, and cancel the booking in the app. Stop at the first lockout/rate-limit and report the exact message.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234578",
+    "test_email": "troll.customer.agent@example.com",
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "p-troll",
+    "platform": "android",
+    "profile": "Stress-tester, 27, Cebu, English (PH), hammers partner forms and action buttons to see whether rate limits, duplicate submits and validation hold.",
+    "goal": "Create or sign in to the partner workspace Troll's Agent Stress Test, then spam partner actions and submits up to the allowed caps (OTP resends, withdraw/submit repeats, rapid taps) and report the first lockout or rate-limit message plus any duplicate or broken state.",
+    "locale": "en-PH",
+    "geo": [10.3157, 123.8854],
+    "test_phone": "+639171234579",
+    "test_email": "troll.partner.agent@example.com",
+    "business_name": "Troll's Agent Stress Test",
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "c-hacker",
+    "platform": "android",
+    "profile": "Security-minded tinkerer, 31, Manila, English (PH), probes the app for bypasses using only the phone and allowed UI/ADB tools.",
+    "goal": "On your own test account only, attempt black-box customer bypasses: app-lock/PIN flow, back and deep-link leaks, malformed or very long inputs, repeated auth, dev-tools exposure, stale session, clipboard and notification privacy. Report reproducible steps and impact; never touch other accounts, API, DB or cloud.",
+    "locale": "en-PH",
+    "geo": [14.5995, 120.9842],
+    "test_phone": "+639171234580",
+    "test_email": "hacker.customer.agent@example.com",
+    "device": {"name": "Pixel 6, Android 13, dark", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "p-hacker",
+    "platform": "android",
+    "profile": "Security-minded tinkerer, 30, Manila, English (PH), probes the partner app for bypasses using only the phone and allowed UI/ADB tools.",
+    "goal": "On your own test account only, attempt black-box partner bypasses: app-lock/PIN flow, back and deep-link leaks, malformed or very long inputs, repeated auth, dev-tools exposure, stale session, clipboard and notification privacy, and restricted payout/staff actions. Report reproducible steps and impact; never touch other accounts, API, DB or cloud.",
+    "locale": "en-PH",
+    "geo": [14.5995, 120.9842],
+    "test_phone": "+639171234581",
+    "test_email": "hacker.partner.agent@example.com",
+    "business_name": "Hacker's Agent Security Test",
+    "device": {"name": "Pixel 7, Android 14, dark", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "c-ron",
+    "platform": "android",
+    "profile": "Middle-aged Filipino man, 49, Lipa City, English (PH), not technical, uses a phone for basics and needs plain words and clear errors.",
+    "goal": "Sign in and complete one customer booking end to end (sandbox payment) while noting every unclear term, jargon message, hidden next step or error that does not explain how to fix it.",
+    "locale": "en-PH",
+    "geo": [13.9411, 121.1631],
+    "test_phone": "+639171234582",
+    "test_email": "ron.agent@example.com",
+    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "p-rod",
+    "platform": "android",
+    "profile": "Middle-aged Filipino man, 52, Iloilo City, English (PH), not technical, sets up a small home-services business and needs plain words and clear errors.",
+    "goal": "Register or sign in as Rod's Agent Home Services and complete one core management task (profile, service/availability or wallet check) while noting every unclear term, jargon message, hidden next step or error that does not explain how to fix it.",
+    "locale": "en-PH",
+    "geo": [10.7202, 122.5621],
+    "test_phone": "+639171234583",
+    "test_email": "rod.agent@example.com",
+    "business_name": "Rod's Agent Home Services",
+    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "c-rosa",
+    "platform": "android",
+    "profile": "Retired grandmother, 68, Tacloban, English (PH), low confidence with apps, small phone, large text at 130%.",
+    "goal": "Register as a new customer on a small phone with 130% font and complete one booking without help; note cut text, hidden controls, unclear labels and any step that makes her hesitate.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234584",
+    "test_email": "rosa.agent@example.com",
+    "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "p-carlo",
+    "platform": "android",
+    "profile": "Solo handyman, 34, Tacloban, English (PH), fresh provider who wants a clean storefront and available slots others can book.",
+    "goal": "Register or sign in as Carlo's Rush Home Fix, publish a clean storefront, create a service and weekly availability covering Tacloban and the current/next Manila-time booking window, and leave the workspace clean and AVAILABLE for a Rush customer booking. Do not delete, pause or book other providers.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234585",
+    "test_email": "carlo.agent@example.com",
+    "business_name": "Carlo's Rush Home Fix",
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
   }
 ]
