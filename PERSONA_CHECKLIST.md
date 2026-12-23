@@ -89,7 +89,34 @@ Phase 3 canceller:
 - [ ] Complete one booking with sandbox pay (p-carlo if offered, else seeded provider)
 - [ ] Note cut/hidden text, keyboard/footer issues, unclear labels
 
-## p-carlo — fresh available provider (Tacloban, Pixel 6, 100%, light, 585)
+## p-carlo - fresh available provider (Tacloban, Pixel 6, 100%, light, 585)
 - [ ] Fresh workspace Carlo's Rush Home Fix; clean storefront/service
 - [ ] Publish weekly availability covering current/next Manila-time window
 - [ ] Leave clean and AVAILABLE for c-troll Rush booking (no delete/pause)
+
+## Pass 16 wave (rewards, referrals, permissions; phones 583/579/582/586, OTP 123456)
+
+## c-tess - fresh customer referral registration + permissions (Cebu, Pixel 6 Android 13, 115%, light, 586)
+- [ ] Register fresh with OTP 123456 using referral code FQ4B2J; review shows code
+- [ ] Profile -> Referrals shows Referral linked, code hidden, plain copy, no raw UUID/enum
+- [ ] Permission matrix: location, camera/photos, notifications deny/blocked/Open settings/grant-return
+- [ ] Settings -> App permissions rows/status/guidance; restore all grants
+
+## p-rod - active incentive claim (Iloilo, Pixel 5 Android 12, 115%, light, 583)
+- [ ] Business -> Incentives: quests, seasonal campaign 1/1 Complete, reached tier Ready to claim, higher tier Locked
+- [ ] Claim dialog Cancel then Claim; pending cannot double submit; claimed not tappable
+- [ ] Wallet balance increases by payout, ledger row shows incentive reward, notification if present
+- [ ] >=48dp targets and plain-English copy at 115%
+
+## p-troll - paused incentives + partner permissions (Cebu, Pixel 7 Android 14, 100%, light, 579)
+- [ ] Incentives paused banner; reached reward Locked, no claim dialog
+- [ ] Location foreground deny/blocked/Settings/grant-return
+- [ ] Background location card guide, denied/blocked/grant; stop sharing after
+- [ ] Camera/photos alternate path; notifications off/fallback/Open settings/grant; App permissions rows
+- [ ] Best-effort microphone call fallback; clear permission flags and restore grants
+
+## c-ron - referrer UI, share, errors, reward voucher (Lipa City, Pixel 5 Android 12, 115%, light, 582)
+- [ ] Referrals: honest copy, Invited/Rewarded counts matching brief, Rewards "Voucher issued" not raw ISSUED, ₱50
+- [ ] Share sheet honest message with code FQ4B2J
+- [ ] Error alerts: own code, invalid code, another valid code after service history; no state change
+- [ ] My Vouchers shows Referral Reward ₱50 voucher readable with expiry

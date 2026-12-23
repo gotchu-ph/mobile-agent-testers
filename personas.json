@@ -363,5 +363,16 @@
     "test_email": "carlo.agent@example.com",
     "business_name": "Carlo's Rush Home Fix",
     "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "c-tess",
+    "platform": "android",
+    "profile": "First-time customer, 29, Cebu, English (PH), careful with permission prompts and referral codes, reads each message before continuing.",
+    "goal": "Register a fresh customer account with a friend's referral code, verify the referral is linked, and test every permission prompt when denied, blocked, and re-enabled in Settings.",
+    "locale": "en-PH",
+    "geo": [10.3157, 123.8854],
+    "test_phone": "+639171234586",
+    "test_email": "tess.agent@example.com",
+    "device": {"name": "Pixel 6, Android 13, 115% font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
   }
 ]
