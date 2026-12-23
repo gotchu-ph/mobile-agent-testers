@@ -34,11 +34,11 @@ other languages.
   in Manila; an Activity time like 12:13 AM is correct for a 4:13 PM status-bar clock.
 - Service Notes accepts long text on the backend with no 100-character limit; if typing
   appears to stop early, re-check with slower input/paste before reporting truncation.
-- Search typed results are coverage-scoped to the first saved addresses: far-away providers
-  should not appear under Matched Services/Providers. No-query Popular Services/Top Providers
-  may still backfill providers from other areas by design; do not report that as an error.
-  If a far-away provider appears in typed results, record the account's saved addresses and
-  distance.
+- Search typed results are coverage-scoped to your saved addresses: providers outside every
+  saved address should not appear under Matched Services/Providers. No-query Popular Services/Top
+  Providers may still backfill providers from other areas by design; do not report that as an error.
+  If a provider outside all saved addresses appears in typed results, record the account's saved
+  addresses and distance.
 - All personas share the seeded QA provider (Gab Tubero) and run concurrently. Existing
   bookings plus the provider's 30-minute buffer can make nearby times unavailable even inside
   the published store hours (e.g. a 10:00 AM booking blocks 9:00 AM). Pick an offered slot or
@@ -47,6 +47,17 @@ other languages.
   window, pick a newly offered slot; the stale slot should clear and availability refetch.
 - If a Summary total/grand total is below the fold or clipped at first view, swipe to scroll
   to the end first; only report clipping if end-of-scroll still leaves it under the footer.
+  The same rule applies to long scroll screens: Home's Recent bookings helper / Active Booking
+  card at the end of the list, and the New address House/Lot and Zip fields below the fold —
+  swipe to the end and report only if they still cannot clear the footer.
+- Onboarding "Your location" may be prefilled from the emulator's GPS coordinates by design;
+  do not report the prefetched address as a defect when it matches your persona's city/coordinates.
+- Search typed results are coverage-scoped to all of your saved addresses (not only the one
+  selected in the Home header). A provider that serves any saved address (e.g. your Tacloban
+  address) is in scope even when another address is selected; do not report it as a far-away
+  leak. Record saved addresses and distance if it still looks wrong.
+- Free-text/address dropdown search: if typed filter text does not appear in a picker search field, retry once, clear it, or pick the option from the scrolled list; never loop the same tap. Stop by about 80 screenshots and write `report.md` + `findings.json` with the rows you covered.
+- If Delete account is blocked by a stale test-account withdrawal in progress from an earlier run, keep the existing account and cover the remaining rows; C03/C04/C15/C16 are also covered by other personas. Do not spend the run retrying delete.
 - Chat unlocks after the provider accepts any booking (Booking Details shows a hint while
   Awaiting Provider). Consultation call gating is consultation-only: audio opens from 10
   minutes before the slot during PREPARATION, video during IN_PROGRESS; chat opens after
