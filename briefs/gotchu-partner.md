@@ -137,3 +137,9 @@ Pass 14 is the final fix pass. Report **every** row below in `report.md` under a
 | P15 | Wallet | Cash In/Withdraw quick picks, Day/Week/Month, inputs >=48dp; header Help/notifications/settings >=48dp. |
 
 Fixture/input note: p-ben's workspace was reset on 2026-12-23 (clean non-screenshot avatar/cover/listing images and complete description) via `_docs/mobile-agent-testers-fixture-cleanup-pass-14.sql`; still do not upload app screenshots as cover/service images. Record the installed partner commit SHA in the report.
+
+Pass 14 rerun instructions:
+- **p-ana:** if you are signed in to an already-approved workspace for your test phone, first use Settings -> Delete account (type `DELETE`), then register again with your persona phone so P02 (registration), P03 (documents), and P04 (review/legal) are exercised and reported; record the delete/re-register path.
+- **p-ben:** keep the existing approved workspace and run at 130% font; exercise P05-P15 including Settings back behavior and Business Profile.
+- If a long business description you type appears cut off mid-sentence, retry typing the remainder or check that the save succeeded with all text; the preview shows the full saved text and adds "View more"/"View less" only when the saved text overflows. Report only if the saved text is longer than what the preview displays with no expand control.
+- Saving an edited service now shows a "Save service changes?" confirmation; Add Service still shows one confirmation with "service" wording.
