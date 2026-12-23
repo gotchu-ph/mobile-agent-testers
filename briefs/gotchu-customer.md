@@ -56,6 +56,10 @@ other languages.
   selected in the Home header). A provider that serves any saved address (e.g. your Tacloban
   address) is in scope even when another address is selected; do not report it as a far-away
   leak. Record saved addresses and distance if it still looks wrong.
+- The fixed footer (Next/Back) on booking screens stays behind the open keyboard by design; dismiss the keyboard before tapping footer actions. It is not a defect when the footer is hidden while typing.
+- Bottom-sheet address lists and scroll screens may need a swipe to reveal additional saved addresses; scroll before reporting an address missing from the sheet.
+- If a screenshot and the uiautomator tree disagree after navigation, trust the current screenshot for tap coordinates (the tree can lag one screen); retry a button at its visible centre before reporting it dead.
+- Sign in keyboard: Continue is intentionally scrolled above the numeric IME at 130%, which can scroll the field label under the header; that is accepted as long as the field, inline error and Continue are visible/tappable.
 - Free-text/address dropdown search: if typed filter text does not appear in a picker search field, retry once, clear it, or pick the option from the scrolled list; never loop the same tap. Stop by about 80 screenshots and write `report.md` + `findings.json` with the rows you covered.
 - If Delete account is blocked by a stale test-account withdrawal in progress from an earlier run, keep the existing account and cover the remaining rows; C03/C04/C15/C16 are also covered by other personas. Do not spend the run retrying delete.
 - Chat unlocks after the provider accepts any booking (Booking Details shows a hint while
