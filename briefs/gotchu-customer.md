@@ -261,6 +261,11 @@ Pass 17 uses fresh test customers only (`c-kiko` +639171234587, `c-lani` +639171
 
 No customer dispatch is active right now. Do not start any Pass 17 stage unless your dispatch prompt says so.
 
-### Pass 17 dispatch - Recovery B-reply (customer: c-lani only)
+### Pass 17 dispatch - Stage 10A (customer: c-lani only, partner offline, camera-denial fallback)
 
-Run this recovery step only; `c-kiko` is not part of this dispatch. Sign in as `c-lani` (`+639171234588`, OTP `123456`). Open Chat -> the **Tomas Agent Consultation** thread for replacement booking **GTC-2026-000079** (ignore the old cancelled GTC-2026-000078 thread). Verify the greeting `Pair B p-tomas recovery greeting` is visible, type the exact reply `Pair B c-lani recovery reply` once, send and confirm it appears once with Sent. Do not cancel/delete/re-register anything. Keep to ~35 tool calls and write `results/c-lani/report.md` + `findings.json` (target <= 12 screenshots).
+Run **Stage 10A only**; `c-kiko` is not part of this dispatch. Sign in as `c-lani` (`+639171234588`, OTP `123456`). The partner is offline. In the terminal run exactly:
+1. `adb shell pm clear-permission-flags com.gotchu.mobile.v1 android.permission.RECORD_AUDIO user-fixed user-set`
+2. `adb shell pm grant com.gotchu.mobile.v1 android.permission.RECORD_AUDIO`
+3. Verify `RECORD_AUDIO: granted=true` in `adb shell dumpsys package com.gotchu.mobile.v1`.
+4. `adb shell pm revoke com.gotchu.mobile.v1 android.permission.CAMERA`.
+Then open booking **GTC-2026-000079** (IN_PROGRESS) -> tap **Join video call**; allow microphone if prompted, **deny camera** at the OS prompt. Expect call/ringing screen with camera fallback copy `Camera access needed`, explanation, `Continue without camera`, no crash. Tap `Continue without camera` if present, confirm call controls stay visible, then `Hang up`/`End call` before the 30s ring times out if possible. Restore camera: `adb shell pm clear-permission-flags com.gotchu.mobile.v1 android.permission.CAMERA user-fixed user-set` then `adb shell pm grant com.gotchu.mobile.v1 android.permission.CAMERA`, verify granted via dumpsys. Report exact copy/screenshots. Keep to ~30 tool calls and write `results/c-lani/report.md` + `findings.json` (<= 12 screenshots).
