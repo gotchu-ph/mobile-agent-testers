@@ -225,3 +225,7 @@ Pass 17 uses fresh test partners only (`p-migs` +639171234589, `p-tomas` +639171
 ### Pass 17 dispatch - Stage 1 (partner: p-migs, p-tomas)
 
 Run **Stage 1 (partner side)** for both partners only: fresh register with OTP `123456`, business/storefront setup, create one **Consultation** service (`Migs Agent Consultation` / `Tomas Agent Consultation`), leave Verified + Available, report exact service/category names, consultation price/duration and next offered slot. Do not accept any booking yet (customer bookings do not exist). Write `results/<persona>/report.md` + `findings.json`. `p-tomas` acts hesitant while completing every step and notes unclear wording. No chat/call actions in this dispatch.
+
+### Pass 17 dispatch - Stage 1 p-migs report-only check
+
+Your workspace **Migs Agent Consultation** was already created in the previous Stage 1 run (same phone `+639171234589`, OTP `123456`). Do **not** re-register, delete, or change any settings. Sign in if needed, verify the existing storefront is Verified + Available, the `Migs Agent Consultation` service exists in the Consultation category (note customer price/duration and the next offered slot), and leave it untouched. Then write `results/p-migs/report.md` + `findings.json` immediately (keep to ~25 tool calls). `p-tomas` is not part of this dispatch.
