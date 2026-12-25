@@ -869,5 +869,89 @@
       "font_scale": 1.15,
       "theme": "light"
     }
+  },
+  {
+    "id": "p-role-owner",
+    "platform": "android",
+    "profile": "Business owner, 36, Tacloban, English (PH), runs an established home-services business and checks owner-only analytics, staff, payouts and reviews.",
+    "goal": "Role QA owner: verify live provider analytics, empty reviews, staff roster/ID visibility, invite manager and two staff, and owner-only payout access.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234576",
+    "test_email": "role.owner@example.com",
+    "business_name": "Ben's Agent Home Services",
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "p-mgr",
+    "platform": "android",
+    "profile": "Business manager, 34, Tacloban, English (PH), hired to assign jobs and run the business day to day but not to move money.",
+    "goal": "Role QA manager: complete staff onboarding, assign jobs to staff, verify manager reads while withdraw/linked payouts/cash-in/ID documents are blocked, then verify partner reviews.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234593",
+    "test_email": "role.manager@example.com",
+    "business_name": "Ben's Agent Home Services",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "p-staff1",
+    "platform": "android",
+    "profile": "Field staff member, 26, Tacloban, English (PH), only needs assigned jobs and has no business or money access.",
+    "goal": "Role QA staff 1: onboard from invite, verify staff-only surfaces, then see and progress only GTC-2026-000082 with no payout figures or sensitive data.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234594",
+    "test_email": "role.staff1@example.com",
+    "business_name": "Ben's Agent Home Services",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "p-staff2",
+    "platform": "android",
+    "profile": "Field staff member, 29, Tacloban, English (PH), careful with details and only needs assigned jobs.",
+    "goal": "Role QA staff 2: onboard from invite, verify staff-only surfaces, then see and progress only GTC-2026-000084 with no payout figures or sensitive data.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234595",
+    "test_email": "role.staff2@example.com",
+    "business_name": "Ben's Agent Home Services",
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   }
 ]
