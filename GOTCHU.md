@@ -156,3 +156,21 @@ gh workflow run agent-testers.yml \
 Use `source_repo=gotchu-ph/gotchu-customer-mobile`, `app_id=com.gotchu.mobile.v1`,
 `android_personas=c-tess` (+ `c-ron` later) for customer runs. Permission test commands and
 fixture details are in the Pass 16 plan; never run fixture SQL/script against production.
+
+## Pass 17 wave (paired consultation chat, reporting, blocking + video call)
+
+New personas in `personas.json`: customers `c-kiko` (587), `c-lani` (588); partners `p-migs` (589, `Migs Agent Consultation`), `p-tomas` (590, `Tomas Agent Consultation`). Pair A = normal customer + normal partner; Pair B = hesitant customer + hesitant partner. Both pairs are online **Consultation** with a real connected VIDEO call. Plan: `plans/mobile-agent-testers-pass17-chat-blocking-pairs.md`; fixture/status helper: `_docs/mobile-agent-testers-fixture-pass-17.py` (`preflight`, `status`, `verify-stage S1..S10C`, `cleanup`). Briefs `briefs/gotchu-customer.md` and `briefs/gotchu-partner.md` contain the exact stage messages/report reasons; update the "Pass 17 dispatch" note before each stage dispatch.
+
+Stages are serial except concurrent call windows: Stage 1 partner (`p-migs,p-tomas`) -> Stage 2 customer (`c-kiko,c-lani`) -> Stage 3 partner -> Stage 4 customer -> Stage 5 partner -> Stage 6 customer -> Stage 7 partner -> Stage 8 customer -> Stage 9 partner -> poll `verify-stage S9` (async `BookingChatObserver` sync) -> Stage 10A `c-lani` camera denial -> Stage 10B concurrent `c-kiko` + `p-migs` call window -> Stage 10C concurrent `c-lani` + `p-tomas` call window -> `verify-stage S10C`, `cleanup`.
+
+Incoming call answer uses `python3 scripts/android/watch_call.py --timeout 100` (allowed in `run_agent.sh`); test chat service ring timeout is 30s and max call duration is 120s. Call-window dispatches pass `reuse_run_id` for the most recent verified build run of each app at the same SHA. Test chat service is `https://gotchu-chat-service-test-utnsevkoja-as.a.run.app` (health `/q/health`); `TRTC_SDK_SECRET_KEY` is set in the test revision and `TRTC_SDK_APP_ID` relies on the app config default `20048929`.
+
+Example stage dispatch:
+
+```bash
+gh workflow run agent-testers.yml \
+  -f source_repo=gotchu-ph/gotchu-partner-mobile -f app_dir=. \
+  -f app_id=com.gotchu.partner.v1 -f android_personas=p-migs,p-tomas \
+  -f ios_personas=none -f brief=briefs/gotchu-partner.md \
+  -f model=opencode:opencode-go/deepseek-v4.1-flash
+```

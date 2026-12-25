@@ -374,5 +374,51 @@
     "test_phone": "+639171234586",
     "test_email": "tess.agent@example.com",
     "device": {"name": "Pixel 6, Android 13, 115% font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "c-kiko",
+    "platform": "android",
+    "profile": "Straightforward customer, 26, Tacloban, English (PH), books an online consultation, chats and calls without fuss but reports anything confusing or broken.",
+    "goal": "Register fresh, book Migs Agent Consultation, test chat, reporting and blocking from the conversation and provider profile, then complete a connected video call.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234587",
+    "test_email": "kiko.agent@example.com",
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "c-lani",
+    "platform": "android",
+    "profile": "Hesitant customer, 33, Tacloban, English (PH), reads every detail before paying, backs out once, and worries about whether a video call will work on her phone.",
+    "goal": "Register fresh, review Tomas Agent Consultation, back out once before paying, then complete the booking, observe a blocked chat side, reply after unblock, and complete a connected video call (including camera denial fallback).",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234588",
+    "test_email": "lani.agent@example.com",
+    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "p-migs",
+    "platform": "android",
+    "profile": "Straightforward partner, 31, Tacloban, English (PH), runs online consultations and wants clean chat and video calls without fuss.",
+    "goal": "Register fresh Migs Agent Consultation, accept one consultation booking, test chat reporting and blocking, start the consultation, and complete a connected video call.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234589",
+    "test_email": "migs.agent@example.com",
+    "business_name": "Migs Agent Consultation",
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "p-tomas",
+    "platform": "android",
+    "profile": "Hesitant partner, 44, Tacloban, English (PH), reads setup, fee and session wording twice before confirming, notes unclear call labels, but finishes every step.",
+    "goal": "Register fresh Tomas Agent Consultation, double-check before accepting and starting a consultation, test chat reporting, blocking/unblocking from chat and booking details, and complete a connected video call.",
+    "locale": "en-PH",
+    "geo": [11.2441, 125.0039],
+    "test_phone": "+639171234590",
+    "test_email": "tomas.agent@example.com",
+    "business_name": "Tomas Agent Consultation",
+    "device": {"name": "Pixel 6, Android 13, 115% font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
   }
 ]

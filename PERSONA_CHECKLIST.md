@@ -120,3 +120,30 @@ Phase 3 canceller:
 - [ ] Share sheet honest message with code FQ4B2J
 - [ ] Error alerts: own code, invalid code, another valid code after service history; no state change
 - [ ] My Vouchers shows Referral Reward ₱50 voucher readable with expiry
+
+## Pass 17 wave (paired consultation chat/report/block/video; phones 587-590, OTP 123456)
+
+## c-kiko - normal customer, Pair A with p-migs (Tacloban, Pixel 6 Android 13 100%, light, 587)
+- [ ] Fresh register; book Migs Agent Consultation (online consultation slot, QR Ph sandbox)
+- [ ] Chat reply, empty-input check, Report message (Spam or scam)
+- [ ] Block/unblock from chat; Block provider from profile; unblock from profile + Blocked accounts; post-unblock message
+- [ ] Connected video call via booking `Join video call` (remote video, Mute, camera, Hang up)
+
+## c-lani - hesitant customer, Pair B with p-tomas (Tacloban, Pixel 5 Android 12 115%, light, 588)
+- [ ] Fresh register; read Tomas Agent Consultation, start checkout, back out once before paying, recheck/re-pick slot, then pay
+- [ ] Chat reply, empty-input check, Report conversation (Something else)
+- [ ] Blocked-side send shows inline amber error, no delivered bubble; reply after unblock
+- [ ] Camera-denial fallback (`Camera access needed`, Continue without camera) and restore camera grant
+- [ ] Connected video call via booking `Join video call`
+
+## p-migs - normal partner, Pair A with c-kiko (Tacloban, Pixel 7 Android 14 100%, light, 589)
+- [ ] Fresh register `Migs Agent Consultation`; create Consultation service; leave Verified + Available
+- [ ] Accept booking, greeting, chat reply, Report message (Harassment or bullying)
+- [ ] Blocked-side send shows inline amber error; Start consultation -> IN_PROGRESS
+- [ ] Connected video call: CALL READY + watch_call.py accept, remote video, Mute, camera, Hang up
+
+## p-tomas - hesitant partner, Pair B with c-lani (Tacloban, Pixel 6 Android 13 115%, light, 590)
+- [ ] Fresh register `Tomas Agent Consultation`; review Consultation setup wording; create service; Verified + Available
+- [ ] Review details before Accept; greeting; reply; Report conversation (Something else)
+- [ ] Block user from chat; unblock from Settings + send; Block customer from booking details + unblock + send
+- [ ] Review Start consultation wording; start -> IN_PROGRESS; connected video call via watch_call.py
