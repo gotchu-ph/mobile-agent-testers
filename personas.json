@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,8 +409,16 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "c-pia",
@@ -221,10 +426,19 @@
     "profile": "Customer, 29, Manila, English (PH), books a home service on a mid-range Android phone.",
     "goal": "Create or sign in to a customer account, complete onboarding, find and book the test partner's service, pay via sandbox, and report anything broken or confusing.",
     "locale": "en-PH",
-    "geo": [14.5995, 120.9842],
+    "geo": [
+      14.5995,
+      120.9842
+    ],
     "test_phone": "+639171234573",
     "test_email": "pia.agent@example.com",
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "c-jojo",
@@ -232,10 +446,19 @@
     "profile": "Customer, 58, Cebu, English (PH), larger text, dark mode, impatient with forms.",
     "goal": "Test account recovery and booking edge cases: invalid input, back navigation, double taps, long text, permission denial, and a booking with large text.",
     "locale": "en-PH",
-    "geo": [10.3157, 123.8854],
+    "geo": [
+      10.3157,
+      123.8854
+    ],
     "test_phone": "+639171234574",
     "test_email": "jojo.agent@example.com",
-    "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "dark"}
+    "device": {
+      "name": "Small phone, Android 11, 130% font",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
   },
   {
     "id": "p-ana",
@@ -243,11 +466,20 @@
     "profile": "New provider, 36, Manila, English (PH), owner of a small cleaning business creating a storefront.",
     "goal": "Register a new partner business, complete onboarding and test-mode verification, create a service and weekly availability in the test city, and preview the storefront.",
     "locale": "en-PH",
-    "geo": [14.5995, 120.9842],
+    "geo": [
+      14.5995,
+      120.9842
+    ],
     "test_phone": "+639171234575",
     "test_email": "ana.agent@example.com",
     "business_name": "Ana's Agent Cleaning",
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "p-ben",
@@ -255,11 +487,20 @@
     "profile": "Provider, 44, Davao, English (PH), larger text, dark mode, checks jobs, availability and wallet.",
     "goal": "Exercise partner registration and provider management: business setup, service and schedule, job alerts, wallet and support; report layout and flow problems.",
     "locale": "en-PH",
-    "geo": [7.1907, 125.4553],
+    "geo": [
+      7.1907,
+      125.4553
+    ],
     "test_phone": "+639171234576",
     "test_email": "ben.agent@example.com",
     "business_name": "Ben's Agent Home Services",
-    "device": {"name": "Pixel 5, Android 12, 130% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.3, "theme": "dark"}
+    "device": {
+      "name": "Pixel 5, Android 12, 130% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
   },
   {
     "id": "c-hesitant",
@@ -267,10 +508,19 @@
     "profile": "Customer, 33, Quezon City, English (PH), hesitant and undecisive: comparison-shops providers, re-reads prices, changes their mind mid-checkout, low commitment, money-careful.",
     "goal": "Phase 1 (hesitant): browse and compare at least two providers/services, hesitate over price and details, then abandon the first checkout before paying. Phase 2 (undecisive): return, flip between providers/options, change address or schedule mid-flow, then complete a booking and pay in sandbox. Phase 3 (canceller): cancel that booking following the in-app path; record refund timing and any penalty/fee shown; if a second booking is possible, cancel it close to the appointment time and record the penalty difference. Report every hesitation point, unclear price, and cancellation outcome.",
     "locale": "en-PH",
-    "geo": [14.6760, 121.0437],
+    "geo": [
+      14.676,
+      121.0437
+    ],
     "test_phone": "+639171234577",
     "test_email": "hesitant.agent@example.com",
-    "device": {"name": "Pixel 7, Android 14, 115% font", "profile": "pixel_7", "android_api": 34, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 7, Android 14, 115% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "c-troll",
@@ -278,10 +528,19 @@
     "profile": "Stress-tester, 24, Tacloban, English (PH), taps and submits rapidly, double-taps buttons and replays actions to see if the app holds up.",
     "goal": "Spam customer buttons/actions up to the allowed caps to test rate limiting and validation; then find the available partner Carlo's Rush Home Fix via Rush, book as soon as possible, sandbox-pay if needed, and cancel the booking in the app. Stop at the first lockout/rate-limit and report the exact message.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234578",
     "test_email": "troll.customer.agent@example.com",
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "p-troll",
@@ -289,11 +548,20 @@
     "profile": "Stress-tester, 27, Cebu, English (PH), hammers partner forms and action buttons to see whether rate limits, duplicate submits and validation hold.",
     "goal": "Create or sign in to the partner workspace Troll's Agent Stress Test, then spam partner actions and submits up to the allowed caps (OTP resends, withdraw/submit repeats, rapid taps) and report the first lockout or rate-limit message plus any duplicate or broken state.",
     "locale": "en-PH",
-    "geo": [10.3157, 123.8854],
+    "geo": [
+      10.3157,
+      123.8854
+    ],
     "test_phone": "+639171234579",
     "test_email": "troll.partner.agent@example.com",
     "business_name": "Troll's Agent Stress Test",
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "c-hacker",
@@ -301,10 +569,19 @@
     "profile": "Security-minded tinkerer, 31, Manila, English (PH), probes the app for bypasses using only the phone and allowed UI/ADB tools.",
     "goal": "On your own test account only, attempt black-box customer bypasses: app-lock/PIN flow, back and deep-link leaks, malformed or very long inputs, repeated auth, dev-tools exposure, stale session, clipboard and notification privacy. Report reproducible steps and impact; never touch other accounts, API, DB or cloud.",
     "locale": "en-PH",
-    "geo": [14.5995, 120.9842],
+    "geo": [
+      14.5995,
+      120.9842
+    ],
     "test_phone": "+639171234580",
     "test_email": "hacker.customer.agent@example.com",
-    "device": {"name": "Pixel 6, Android 13, dark", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "dark"}
+    "device": {
+      "name": "Pixel 6, Android 13, dark",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "p-hacker",
@@ -312,11 +589,20 @@
     "profile": "Security-minded tinkerer, 30, Manila, English (PH), probes the partner app for bypasses using only the phone and allowed UI/ADB tools.",
     "goal": "On your own test account only, attempt black-box partner bypasses: app-lock/PIN flow, back and deep-link leaks, malformed or very long inputs, repeated auth, dev-tools exposure, stale session, clipboard and notification privacy, and restricted payout/staff actions. Report reproducible steps and impact; never touch other accounts, API, DB or cloud.",
     "locale": "en-PH",
-    "geo": [14.5995, 120.9842],
+    "geo": [
+      14.5995,
+      120.9842
+    ],
     "test_phone": "+639171234581",
     "test_email": "hacker.partner.agent@example.com",
     "business_name": "Hacker's Agent Security Test",
-    "device": {"name": "Pixel 7, Android 14, dark", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "device": {
+      "name": "Pixel 7, Android 14, dark",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "c-ron",
@@ -324,10 +610,19 @@
     "profile": "Middle-aged Filipino man, 49, Lipa City, English (PH), not technical, uses a phone for basics and needs plain words and clear errors.",
     "goal": "Sign in and complete one customer booking end to end (sandbox payment) while noting every unclear term, jargon message, hidden next step or error that does not explain how to fix it.",
     "locale": "en-PH",
-    "geo": [13.9411, 121.1631],
+    "geo": [
+      13.9411,
+      121.1631
+    ],
     "test_phone": "+639171234582",
     "test_email": "ron.agent@example.com",
-    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "p-rod",
@@ -335,11 +630,20 @@
     "profile": "Middle-aged Filipino man, 52, Iloilo City, English (PH), not technical, sets up a small home-services business and needs plain words and clear errors.",
     "goal": "Register or sign in as Rod's Agent Home Services and complete one core management task (profile, service/availability or wallet check) while noting every unclear term, jargon message, hidden next step or error that does not explain how to fix it.",
     "locale": "en-PH",
-    "geo": [10.7202, 122.5621],
+    "geo": [
+      10.7202,
+      122.5621
+    ],
     "test_phone": "+639171234583",
     "test_email": "rod.agent@example.com",
     "business_name": "Rod's Agent Home Services",
-    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "c-rosa",
@@ -347,10 +651,19 @@
     "profile": "Retired grandmother, 68, Tacloban, English (PH), low confidence with apps, small phone, large text at 130%.",
     "goal": "Register as a new customer on a small phone with 130% font and complete one booking without help; note cut text, hidden controls, unclear labels and any step that makes her hesitate.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234584",
     "test_email": "rosa.agent@example.com",
-    "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "device": {
+      "name": "Small phone, Android 11, 130% font",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "p-carlo",
@@ -358,11 +671,20 @@
     "profile": "Solo handyman, 34, Tacloban, English (PH), fresh provider who wants a clean storefront and available slots others can book.",
     "goal": "Register or sign in as Carlo's Rush Home Fix, publish a clean storefront, create a service and weekly availability covering Tacloban and the current/next Manila-time booking window, and leave the workspace clean and AVAILABLE for a Rush customer booking. Do not delete, pause or book other providers.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234585",
     "test_email": "carlo.agent@example.com",
     "business_name": "Carlo's Rush Home Fix",
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "c-tess",
@@ -370,10 +692,19 @@
     "profile": "First-time customer, 29, Cebu, English (PH), careful with permission prompts and referral codes, reads each message before continuing.",
     "goal": "Register a fresh customer account with a friend's referral code, verify the referral is linked, and test every permission prompt when denied, blocked, and re-enabled in Settings.",
     "locale": "en-PH",
-    "geo": [10.3157, 123.8854],
+    "geo": [
+      10.3157,
+      123.8854
+    ],
     "test_phone": "+639171234586",
     "test_email": "tess.agent@example.com",
-    "device": {"name": "Pixel 6, Android 13, 115% font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13, 115% font",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "c-kiko",
@@ -381,10 +712,19 @@
     "profile": "Straightforward customer, 26, Tacloban, English (PH), books an online consultation, chats and calls without fuss but reports anything confusing or broken.",
     "goal": "Register fresh, book Migs Agent Consultation, test chat, reporting and blocking from the conversation and provider profile, then complete a connected video call.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234587",
     "test_email": "kiko.agent@example.com",
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "c-lani",
@@ -392,10 +732,19 @@
     "profile": "Hesitant customer, 33, Tacloban, English (PH), reads every detail before paying, backs out once, and worries about whether a video call will work on her phone.",
     "goal": "Register fresh, review Tomas Agent Consultation, back out once before paying, then complete the booking, observe a blocked chat side, reply after unblock, and complete a connected video call (including camera denial fallback).",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234588",
     "test_email": "lani.agent@example.com",
-    "device": {"name": "Pixel 5, Android 12, 115% font", "profile": "pixel_5", "android_api": 31, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "p-migs",
@@ -403,11 +752,20 @@
     "profile": "Straightforward partner, 31, Tacloban, English (PH), runs online consultations and wants clean chat and video calls without fuss.",
     "goal": "Register fresh Migs Agent Consultation, accept one consultation booking, test chat reporting and blocking, start the consultation, and complete a connected video call.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234589",
     "test_email": "migs.agent@example.com",
     "business_name": "Migs Agent Consultation",
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "p-tomas",
@@ -415,10 +773,101 @@
     "profile": "Hesitant partner, 44, Tacloban, English (PH), reads setup, fee and session wording twice before confirming, notes unclear call labels, but finishes every step.",
     "goal": "Register fresh Tomas Agent Consultation, double-check before accepting and starting a consultation, test chat reporting, blocking/unblocking from chat and booking details, and complete a connected video call.",
     "locale": "en-PH",
-    "geo": [11.2441, 125.0039],
+    "geo": [
+      11.2441,
+      125.0039
+    ],
     "test_phone": "+639171234590",
     "test_email": "tomas.agent@example.com",
     "business_name": "Tomas Agent Consultation",
-    "device": {"name": "Pixel 6, Android 13, 115% font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13, 115% font",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "c-del1",
+    "platform": "android",
+    "profile": "Straightforward customer, 28, Tacloban, English (PH), tests permanent account deletion and clean re-registration.",
+    "goal": "Delete the customer account, verify the session/data are gone, then OTP the same phone and register a brand-new clean account.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234591",
+    "test_email": "del.customer1@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "c-del2",
+    "platform": "android",
+    "profile": "Cautious customer, 34, Tacloban, English (PH), uses larger text and double-checks delete warnings and fresh re-registration.",
+    "goal": "Delete the customer account, confirm no old profile/wallet/activity/bookings persist after same-phone OTP, and register a fresh account.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234592",
+    "test_email": "del.customer2@example.com",
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "p-del1",
+    "platform": "android",
+    "profile": "Straightforward partner, 32, Tacloban, English (PH), tests deleting a provider business and clean same-phone re-registration.",
+    "goal": "Register a fresh provider business, delete the partner account, verify local data/session are gone, then OTP the same phone and register a brand-new business with no old data.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234571",
+    "test_email": "del.partner1@example.com",
+    "business_name": "Deletion Probe Partner One",
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "p-del2",
+    "platform": "android",
+    "profile": "Cautious partner, 38, Tacloban, English (PH), uses larger text and checks delete warnings and fresh business state after re-registration.",
+    "goal": "Register a fresh provider business, delete the partner account, verify the same phone starts a brand-new provider identity with no old business/service/notifications, and register again.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234572",
+    "test_email": "del.partner2@example.com",
+    "business_name": "Deletion Probe Partner Two",
+    "device": {
+      "name": "Pixel 6, Android 13, 115% font",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   }
 ]
