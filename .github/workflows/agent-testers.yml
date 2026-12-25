@@ -173,6 +173,9 @@ jobs:
           BUILD_ARGS_SECRET: ${{ secrets.BUILD_ARGS }}
           ARTIFACT: ${{ inputs.apk_path }}
           FRAMEWORK: ${{ inputs.framework }}   # through env, like the others: ${{ }} in run: is shell
+          # Test builds have no Sentry upload token; source-map upload is not needed for QA.
+          SENTRY_DISABLE_AUTO_UPLOAD: "true"
+          SENTRY_DISABLE_NATIVE_DEBUG_UPLOAD: "true"
         run: bash scripts/build/android.sh "$APP_DIR" "$FRAMEWORK"
       # Public: which source was built and the hash of the APK, nothing from inside it
       - name: What was built
