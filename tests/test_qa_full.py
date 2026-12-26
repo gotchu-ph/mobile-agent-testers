@@ -82,12 +82,14 @@ class PerPersonaBriefs(unittest.TestCase):
             (Path(tmp) / "personas.json").write_text(json.dumps([{"id": "p1", "platform": "android", "device": {}}]), encoding="utf-8")
             for env in (
                 {"BRIEF_MAP": json.dumps({"p1": "../evil.md"})},
-                {"BRIEF_MAP": "not-json"},
+                {"BRIEF_MAP": "{not-json"},
                 {"ACTION_BUDGET_MAP": json.dumps({"p1": 0})},
                 {"ACTION_BUDGET_MAP": json.dumps({"p1": True})},
             ):
                 out = matrix("android", "p1", cwd=tmp, **env)
                 self.assertNotEqual(out.returncode, 0, env)
+            default = matrix("android", "p1", cwd=tmp, BRIEF_MAP="AGENT_BRIEF.md")
+            self.assertEqual(default.returncode, 0, default.stderr)
 
     def test_workflow_wires_brief_map_action_budget_within_input_limit(self):
         for token in ("BRIEF_MAP: ${{ inputs.brief }}", "matrix.brief ||", "ACTION_BUDGET: ${{ matrix.action_budget || '' }}", "max-parallel: 10"):
