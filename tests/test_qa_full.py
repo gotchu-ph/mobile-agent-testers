@@ -89,11 +89,15 @@ class PerPersonaBriefs(unittest.TestCase):
                 out = matrix("android", "p1", cwd=tmp, **env)
                 self.assertNotEqual(out.returncode, 0, env)
 
-    def test_workflow_wires_brief_map_action_budget_and_max_parallel(self):
-        for token in ("brief_map:", "action_budget_map:", "max_parallel:", "BRIEF_MAP:", "ACTION_BUDGET_MAP:",
-                      "matrix.brief ||", "ACTION_BUDGET: ${{ matrix.action_budget || '' }}",
-                      "max-parallel: ${{ fromJSON(inputs.max_parallel) }}"):
+    def test_workflow_wires_brief_map_action_budget_within_input_limit(self):
+        for token in ("BRIEF_MAP: ${{ inputs.brief }}", "matrix.brief ||", "ACTION_BUDGET: ${{ matrix.action_budget || '' }}", "max-parallel: 10"):
             self.assertIn(token, WORKFLOW)
+        import yaml
+        workflow = yaml.safe_load(WORKFLOW)
+        inputs = workflow[True]["workflow_dispatch"]["inputs"]
+        self.assertLessEqual(len(inputs), 25)
+        self.assertNotIn("brief_map", inputs)
+        self.assertNotIn("action_budget_map", inputs)
         run_agent = (ROOT / "scripts/android/run_agent.sh").read_text(encoding="utf-8")
         self.assertIn("ACTION_BUDGET", run_agent)
         self.assertIn("BUDGET_NOTE", run_agent)

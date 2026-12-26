@@ -26,6 +26,8 @@ def json_map(name, value_type):
     raw = os.environ.get(name, "").strip()
     if not raw:
         return {}
+    if name == "BRIEF_MAP" and not raw.startswith("{"):
+        return {}
     try:
         value = json.loads(raw)
     except json.JSONDecodeError as exc:
@@ -35,8 +37,18 @@ def json_map(name, value_type):
     return value
 
 
-brief_map = json_map("BRIEF_MAP", str)
+brief_spec = json_map("BRIEF_MAP", str)
 budget_map = json_map("ACTION_BUDGET_MAP", int)
+brief_map = {}
+for key, value in brief_spec.items():
+    if isinstance(value, str):
+        brief_map[key] = value
+    elif isinstance(value, dict) and isinstance(value.get("brief"), str):
+        brief_map[key] = value["brief"]
+        if "action_budget" in value:
+            budget_map[key] = value["action_budget"]
+    else:
+        raise SystemExit(f"Invalid brief entry for {key}: {value!r}")
 rows = []
 for pid in wanted:
     p = personas[pid]
