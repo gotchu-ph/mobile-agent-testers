@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:54:33.570283+00:00",
+  "generated_at": "2026-12-26T22:24:36.702584+00:00",
   "slots": {
     "owner-B0a": {
       "phone": "+639171234608",
@@ -341,7 +341,7 @@
       "has_token": true
     },
     "b4_extra_charge_id": "38491891-7c6d-4580-a400-81ae0d0f7808",
-    "wave_a_prepared_at": "2026-12-26T15:54:33.424633+00:00",
+    "wave_a_prepared_at": "2026-12-26T17:01:25.375216+00:00",
     "b6_profile_id": "43445d76-ea01-4686-8837-6bb38a75df63",
     "b6_reject_reason": "FULLQA Wave B fixture rejection: upload corrected documents"
   }
