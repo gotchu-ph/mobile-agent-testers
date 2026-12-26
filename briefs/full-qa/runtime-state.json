@@ -1,0 +1,311 @@
+{
+  "generated_at": "2026-12-26T12:59:28.052908+00:00",
+  "slots": {
+    "owner-B0a": {
+      "phone": "+639171234608",
+      "profileId": "b6ee4fa2-12cd-49f9-b2fd-15585cdeb944",
+      "listingId": "8d3ae357-6bfd-474f-a618-c7e59fca90a4",
+      "businessName": "FULLQA Frozen Home A"
+    },
+    "owner-B0b": {
+      "phone": "+639171234609",
+      "profileId": "aa5ce72d-082d-471f-90e9-f3afab97368c",
+      "listingId": "bf0340f0-a838-4182-984c-587c8da27d3b",
+      "businessName": "FULLQA Frozen Home B"
+    },
+    "owner-B3": {
+      "phone": "+639171234610",
+      "profileId": "feac72fa-8a52-466a-af87-568b27864ede",
+      "listingId": "fe6cb1cd-e0a8-4290-b0a2-41149567bc10",
+      "businessName": "FULLQA Manager Ops"
+    },
+    "owner-B4": {
+      "phone": "+639171234611",
+      "profileId": "94f3ca64-c583-4394-96f6-592d0b728770",
+      "listingId": "e67b3788-0dbe-4bbd-9fdd-1a3dfaa0bab6",
+      "businessName": "FULLQA Staff One Jobs"
+    },
+    "owner-B5": {
+      "phone": "+639171234612",
+      "profileId": "4fef7fca-4a70-4d47-8eab-b9c71e210f01",
+      "listingId": "67998610-e50c-4b82-ac24-3e18471d8732",
+      "businessName": "FULLQA Staff Two Pending"
+    },
+    "p-qa-owner-a": {
+      "phone": "+639171234597",
+      "profileId": "2f6dde82-31fb-48c7-a942-695d176f0bff",
+      "listingId": "0d2c72e6-346c-4b51-93ec-497cbf9e4636",
+      "businessName": "FULLQA Owner A Services",
+      "role": "OWNER"
+    },
+    "p-qa-owner-b": {
+      "phone": "+639171234598",
+      "profileId": "4ff44d02-7181-48d5-a209-1279f5a7307a",
+      "listingId": "def6626f-436b-4491-83db-7e22d967af2c",
+      "businessName": "FULLQA Owner B Finance",
+      "role": "OWNER"
+    },
+    "c-qa-booker": {
+      "phone": "+639171234604",
+      "userId": "d2732696-f905-4b85-85ab-2ab0f872a179",
+      "role": "CONSUMER"
+    },
+    "c-qa-service": {
+      "phone": "+639171234605",
+      "userId": "9495e7fe-4a61-47f9-95d2-e25366de8c3f",
+      "role": "CONSUMER"
+    },
+    "c-qa-edge": {
+      "phone": "+639171234606",
+      "userId": "6a2170a9-b865-447b-825a-2710e4a193c9",
+      "role": "CONSUMER"
+    },
+    "p-qa-manager": {
+      "phone": "+639171234599",
+      "business": "B3",
+      "userId": "c78bbead-b075-4d33-a8a2-eaf56a8357eb",
+      "staffId": "7594f9ff-eb4b-409e-92f6-c5259bee22da",
+      "role": "MANAGER"
+    },
+    "p-qa-staff1": {
+      "phone": "+639171234600",
+      "business": "B4",
+      "userId": "a5c472cd-0655-4fb5-bb49-b002b8c7ea10",
+      "staffId": "6df23ace-6a2b-4128-999f-f5da08a10522",
+      "role": "STAFF"
+    },
+    "p-qa-staff2": {
+      "phone": "+639171234601",
+      "business": "B5",
+      "userId": "57d7833d-f412-43e6-bb0d-8f3bdb5560b1",
+      "staffId": "d7ad2e95-47db-4252-8abb-ff7730099a89",
+      "role": "STAFF"
+    }
+  },
+  "businesses": {
+    "B0a": {
+      "userId": "bd492ff2-dc4a-464f-91a6-65a07392e871",
+      "profileId": "b6ee4fa2-12cd-49f9-b2fd-15585cdeb944",
+      "listingId": "8d3ae357-6bfd-474f-a618-c7e59fca90a4",
+      "phone": "+639171234608",
+      "businessName": "FULLQA Frozen Home A",
+      "availabilityOk": true
+    },
+    "B0b": {
+      "userId": "920890ec-e7e7-4fa4-9a4f-591a85a369eb",
+      "profileId": "aa5ce72d-082d-471f-90e9-f3afab97368c",
+      "listingId": "bf0340f0-a838-4182-984c-587c8da27d3b",
+      "phone": "+639171234609",
+      "businessName": "FULLQA Frozen Home B",
+      "availabilityOk": true
+    },
+    "B3": {
+      "userId": "25a32d2b-7c8f-4154-ac40-7f3ef233ffdd",
+      "profileId": "feac72fa-8a52-466a-af87-568b27864ede",
+      "listingId": "fe6cb1cd-e0a8-4290-b0a2-41149567bc10",
+      "phone": "+639171234610",
+      "businessName": "FULLQA Manager Ops",
+      "availabilityOk": true
+    },
+    "B4": {
+      "userId": "3bfae810-f3f4-4415-8707-1ab6db60197c",
+      "profileId": "94f3ca64-c583-4394-96f6-592d0b728770",
+      "listingId": "e67b3788-0dbe-4bbd-9fdd-1a3dfaa0bab6",
+      "phone": "+639171234611",
+      "businessName": "FULLQA Staff One Jobs",
+      "availabilityOk": true
+    },
+    "B5": {
+      "userId": "d08448b4-8d04-4934-adc7-ceb322e875ce",
+      "profileId": "4fef7fca-4a70-4d47-8eab-b9c71e210f01",
+      "listingId": "67998610-e50c-4b82-ac24-3e18471d8732",
+      "phone": "+639171234612",
+      "businessName": "FULLQA Staff Two Pending",
+      "availabilityOk": true
+    },
+    "B1": {
+      "userId": "b701a59a-37f4-48d8-88db-10c4843eab07",
+      "profileId": "2f6dde82-31fb-48c7-a942-695d176f0bff",
+      "listingId": "0d2c72e6-346c-4b51-93ec-497cbf9e4636",
+      "phone": "+639171234597",
+      "businessName": "FULLQA Owner A Services",
+      "availabilityOk": true
+    },
+    "B2": {
+      "userId": "ad76cedf-2cde-4b4c-81c2-259d93d62348",
+      "profileId": "4ff44d02-7181-48d5-a209-1279f5a7307a",
+      "listingId": "def6626f-436b-4491-83db-7e22d967af2c",
+      "phone": "+639171234598",
+      "businessName": "FULLQA Owner B Finance",
+      "availabilityOk": true
+    }
+  },
+  "bookings": {
+    "b0a_completed": {
+      "id": "bb5e330c-4203-4253-8249-d59dc616af49",
+      "bookingNumber": "GTC-2026-000120",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA frozen B0a completed reviewable",
+      "customer_slot": "c-qa-booker",
+      "business": "B0a"
+    },
+    "b0a_upcoming": {
+      "id": "1110a203-bd77-4c0c-a686-a4f85cab6281",
+      "bookingNumber": "GTC-2026-000122",
+      "status": "AWAITING_ASSIGNMENT",
+      "note": "FULLQA frozen B0a upcoming",
+      "customer_slot": "c-qa-booker",
+      "business": "B0a"
+    },
+    "b0b_active": {
+      "id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
+      "bookingNumber": "GTC-2026-000124",
+      "status": "PREPARATION",
+      "note": "FULLQA frozen B0b active extra-charge",
+      "customer_slot": "c-qa-booker",
+      "business": "B0b"
+    },
+    "b0b_cancel": {
+      "id": "50316d49-433c-4980-9a61-0eef9a2ed8cd",
+      "bookingNumber": "GTC-2026-000126",
+      "status": "AWAITING_ASSIGNMENT",
+      "note": "FULLQA frozen B0b cancellable",
+      "customer_slot": "c-qa-booker",
+      "business": "B0b"
+    },
+    "b1_review_5": {
+      "id": "c63a76c0-5522-4238-a319-fe1a8fa7c187",
+      "bookingNumber": "GTC-2026-000128",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B1 five-star review",
+      "customer_slot": "c-qa-booker",
+      "business": "B1"
+    },
+    "b1_review_3": {
+      "id": "ef2a0cf0-5b7c-4786-851a-6a33234b9799",
+      "bookingNumber": "GTC-2026-000130",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B1 three-star review",
+      "customer_slot": "c-qa-service",
+      "business": "B1"
+    },
+    "b1_review_1": {
+      "id": "c298f66d-ab59-4d90-9055-c07e7c3b77a2",
+      "bookingNumber": "GTC-2026-000132",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B1 one-star review",
+      "customer_slot": "c-qa-booker",
+      "business": "B1"
+    },
+    "b1_pending_payout": {
+      "id": "5f5727c5-84e5-435b-9c22-4bd86a9b4845",
+      "bookingNumber": "GTC-2026-000134",
+      "status": "PREPARATION",
+      "note": "FULLQA B1 pending payout job",
+      "customer_slot": "c-qa-service",
+      "business": "B1"
+    },
+    "b2_completed": {
+      "id": "5abcfc54-d250-469a-967c-d02abb838778",
+      "bookingNumber": "GTC-2026-000136",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B2 completed receipt",
+      "customer_slot": "c-qa-booker",
+      "business": "B2"
+    },
+    "b2_provider_resolution": {
+      "id": "79a9f928-1b57-4c2e-b441-929ab6efce18",
+      "bookingNumber": "GTC-2026-000138",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B2 provider resolution",
+      "customer_slot": "c-qa-service",
+      "business": "B2"
+    },
+    "b2_customer_resolution": {
+      "id": "d69c4403-9d0a-4786-b04b-42ffee5cdff6",
+      "bookingNumber": "GTC-2026-000140",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B2 customer resolution",
+      "customer_slot": "c-qa-booker",
+      "business": "B2"
+    },
+    "b3_unassigned": {
+      "id": "a92282d0-ab76-4ba9-9ac4-23c380027f4d",
+      "bookingNumber": "GTC-2026-000142",
+      "status": "AWAITING_ASSIGNMENT",
+      "note": "FULLQA B3 manager assign target",
+      "customer_slot": "c-qa-booker",
+      "business": "B3"
+    },
+    "b3_assigned": {
+      "id": "960c7c10-24ab-4f56-b558-8d8428c4518e",
+      "bookingNumber": "GTC-2026-000144",
+      "status": "PREPARATION",
+      "note": "FULLQA B3 manager detail job",
+      "assignedStaffId": "7594f9ff-eb4b-409e-92f6-c5259bee22da",
+      "customer_slot": "c-qa-service",
+      "business": "B3"
+    },
+    "b4_staff1_active": {
+      "id": "c20f4443-16be-4022-80a9-9b9c3c5c3072",
+      "bookingNumber": "GTC-2026-000146",
+      "status": "PREPARATION",
+      "note": "FULLQA B4 staff1 active job",
+      "assignedStaffId": "6df23ace-6a2b-4128-999f-f5da08a10522",
+      "customer_slot": "c-qa-booker",
+      "business": "B4"
+    },
+    "b4_pair": {
+      "id": "887944eb-9b10-496b-9dc7-7bd43ff7df76",
+      "bookingNumber": "GTC-2026-000148",
+      "status": "PREPARATION",
+      "note": "FULLQA B4 paired call/chat job",
+      "assignedStaffId": "6df23ace-6a2b-4128-999f-f5da08a10522",
+      "customer_slot": "c-qa-service",
+      "business": "B4"
+    },
+    "b5_staff2_pending": {
+      "id": "6b4fbd0a-edc6-4132-89fc-9c44b16b2efb",
+      "bookingNumber": "GTC-2026-000150",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA B5 staff2 pending payout",
+      "assignedStaffId": "d7ad2e95-47db-4252-8abb-ff7730099a89",
+      "customer_slot": "c-qa-service",
+      "business": "B5"
+    },
+    "cservice_dispute": {
+      "id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
+      "bookingNumber": "GTC-2026-000152",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA c-service seeded open dispute",
+      "customer_slot": "c-qa-service",
+      "business": "B0a"
+    }
+  },
+  "admin": {
+    "phone": "+639171234596"
+  },
+  "notes": {
+    "b0b_extra_charge_id": "bf8338f1-9330-4652-8799-a8c32a8996b2",
+    "b0b_extra_charge_request_id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
+    "b0b_active_id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
+    "cservice_dispute_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
+    "cservice_dispute_booking_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
+    "pair_booking_id": "887944eb-9b10-496b-9dc7-7bd43ff7df76",
+    "invited_phone": "+639171234607",
+    "invite_status": 200,
+    "unregistered_slots": [
+      "p-qa-new:+639171234602",
+      "c-qa-new:+639171234603"
+    ],
+    "baseline_at": "2026-12-26T12:59:27.577843+00:00",
+    "pre_wave_b_invite": {
+      "status": 409,
+      "response": {
+        "error": "Conflict",
+        "message": "This mobile number has a pending invitation for this business. Revoke the existing invite before sending a new one.",
+        "status": 409
+      }
+    }
+  }
+}
