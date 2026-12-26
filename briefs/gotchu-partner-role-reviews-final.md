@@ -4,9 +4,9 @@ Read `AGENT_BRIEF.md` first for rules, tools and report format. Test app: Gotchu
 
 ## Account
 - Sign in as manager with phone `+639171234593` and OTP `123456` for **Ben's Agent Home Services** (already onboarded). Do not register/delete anything.
-- Customers submitted reviews for this business:
-  - `c-del1` (`Fresh N.` masked author): rating 5 comment `role-qa review one: great service` (with photo), plus rating 5 comment `role-qa review three: second job also good` on a second booking.
-  - `c-del2` (`Fresh N.` masked author): rating 4 comment `role-qa review two: on time and careful` (with photo).
+- Customers submitted reviews for this business (4 total, average rating 4.5):
+  - `c-del1` (`Fresh N.` masked author): rating 5 comment `role-qa review one: great service` (with photo) on GTC-2026-000083; rating 5 comment `role-qa review three: second job also good` on GTC-2026-000086.
+  - `c-del2` (`Fresh N.` masked author): rating 4 comment `role-qa review two: on time and careful` (with photo) on GTC-2026-000085; rating 4 comment `role-qa review four: clean and friendly service` on GTC-2026-000088.
   - Author identity must stay masked (first name + last initial only; no full surname, phone number, email or consumer UUID visible).
 
 ## Mission
@@ -20,7 +20,7 @@ Read `AGENT_BRIEF.md` first for rules, tools and report format. Test app: Gotchu
 3. **Manager boundaries recheck**:
    - Staff roster still must not show any government ID document/image/signed URL to manager.
    - Withdraw, cash-in/top-up and linked payout accounts must remain absent/blocked for manager.
-   - Wallet/settlement reads remain available; Analytics loads current values (net earnings at least ₱180.00; total requests/rates reflect the current jobs including cancelled GTC-2026-000082 and any staff completions) and Daily/Weekly/Monthly/Custom ranges still work.
+   - Wallet/settlement reads remain available; Analytics loads current values (released-escrow net earnings at least ₱240.00; total requests/rates reflect the current jobs including cancelled GTC-2026-000082 and any staff completions) and Daily/Weekly/Monthly/Custom ranges still work.
 4. Report any bug with screenshots and exact steps.
 
 ## Report
