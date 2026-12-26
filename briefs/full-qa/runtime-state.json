@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:59:28.052908+00:00",
+  "generated_at": "2026-12-26T14:00:31.196194+00:00",
   "slots": {
     "owner-B0a": {
       "phone": "+639171234608",
@@ -258,7 +258,7 @@
     "b4_pair": {
       "id": "887944eb-9b10-496b-9dc7-7bd43ff7df76",
       "bookingNumber": "GTC-2026-000148",
-      "status": "PREPARATION",
+      "status": "ON_THE_WAY",
       "note": "FULLQA B4 paired call/chat job",
       "assignedStaffId": "6df23ace-6a2b-4128-999f-f5da08a10522",
       "customer_slot": "c-qa-service",
@@ -306,6 +306,34 @@
         "message": "This mobile number has a pending invitation for this business. Revoke the existing invite before sending a new one.",
         "status": 409
       }
-    }
+    },
+    "admin_otp_gate": {
+      "admin_id": "3e7a89ed-4492-8ddc-c161-53d9d2fc6547",
+      "admin_email": "dhancomendoza@gmail.com",
+      "phone_was": "+639171234596",
+      "preflight": 200,
+      "preflight_body": {
+        "ok": true
+      },
+      "otp_request": 200,
+      "verify": 200,
+      "verify_keys": [
+        "accessToken",
+        "firstName",
+        "isNewConsumer",
+        "isNewUser",
+        "lastName",
+        "pendingStaffRegistration",
+        "phoneNumber",
+        "role",
+        "tokenType",
+        "userId"
+      ],
+      "role": "ADMIN",
+      "claims_groups": null,
+      "has_token": true
+    },
+    "b4_extra_charge_id": "38491891-7c6d-4580-a400-81ae0d0f7808",
+    "wave_a_prepared_at": "2026-12-26T14:00:31.195468+00:00"
   }
 }
