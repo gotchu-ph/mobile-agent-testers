@@ -20,7 +20,7 @@ Read `AGENT_BRIEF.md` first for rules, tools and report format. Test app: Gotchu
 3. **Manager boundaries recheck**:
    - Staff roster still must not show any government ID document/image/signed URL to manager.
    - Withdraw, cash-in/top-up and linked payout accounts must remain absent/blocked for manager.
-   - Wallet/settlement reads remain available; Analytics loads current values (baseline at least ₱180.00 net earnings, 5 requests; values increase if staff completed assigned jobs) and Daily/Weekly/Monthly/Custom ranges still work.
+   - Wallet/settlement reads remain available; Analytics loads current values (net earnings at least ₱180.00; total requests/rates reflect the current jobs including cancelled GTC-2026-000082 and any staff completions) and Daily/Weekly/Monthly/Custom ranges still work.
 4. Report any bug with screenshots and exact steps.
 
 ## Report
