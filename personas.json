@@ -953,5 +953,211 @@
       "font_scale": 1.15,
       "theme": "light"
     }
+  },
+  {
+    "id": "p-qa-owner-a",
+    "platform": "android",
+    "profile": "Owner of isolated business A: tests Home/Business setup, catalog, availability, staff/reviews/analytics, settings.",
+    "goal": "Owner of isolated business A: tests Home/Business setup, catalog, availability, staff/reviews/analytics, settings.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234597",
+    "test_email": "qa.owner.a@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    },
+    "business_name": "FULLQA Owner A Business"
+  },
+  {
+    "id": "p-qa-owner-b",
+    "platform": "android",
+    "profile": "Owner of isolated business B: tests wallet, payouts, withdrawals, cash-in, linked payouts, disputes, deletion and dark theme.",
+    "goal": "Owner of isolated business B: tests wallet, payouts, withdrawals, cash-in, linked payouts, disputes, deletion and dark theme.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234598",
+    "test_email": "qa.owner.b@example.com",
+    "device": {
+      "name": "Pixel 5, Android 12, dark",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    },
+    "business_name": "FULLQA Owner B Finance"
+  },
+  {
+    "id": "p-qa-manager",
+    "platform": "android",
+    "profile": "Manager of isolated QA business: tests jobs, assignment, chat, reviews, analytics, read-only wallet and boundaries.",
+    "goal": "Manager of isolated QA business: tests jobs, assignment, chat, reviews, analytics, read-only wallet and boundaries.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234599",
+    "test_email": "qa.manager@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    },
+    "business_name": "FULLQA Manager"
+  },
+  {
+    "id": "p-qa-staff1",
+    "platform": "android",
+    "profile": "Staff member on isolated active job: tests Chat, job lifecycle, proof, call pair, settings and role boundaries.",
+    "goal": "Staff member on isolated active job: tests Chat, job lifecycle, proof, call pair, settings and role boundaries.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234600",
+    "test_email": "qa.staff1@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    },
+    "business_name": "FULLQA Staff One"
+  },
+  {
+    "id": "p-qa-staff2",
+    "platform": "android",
+    "profile": "Staff member on isolated pending-payout job at 130% font: tests job detail, chat, layout and role negatives.",
+    "goal": "Staff member on isolated pending-payout job at 130% font: tests job detail, chat, layout and role negatives.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234601",
+    "test_email": "qa.staff2@example.com",
+    "device": {
+      "name": "Pixel 5, Android 12, 130% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "light"
+    },
+    "business_name": "FULLQA Staff Two"
+  },
+  {
+    "id": "p-qa-new",
+    "platform": "android",
+    "profile": "Fresh provider registration and KYC screening; Wave B reupload/approval then accepts fixture-seeded staff invite on +639171234607.",
+    "goal": "Fresh provider registration and KYC screening; Wave B reupload/approval then accepts fixture-seeded staff invite on +639171234607.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234602",
+    "test_email": "qa.newprovider@example.com",
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    },
+    "business_name": "FULLQA New Provider"
+  },
+  {
+    "id": "c-qa-new",
+    "platform": "android",
+    "profile": "Fresh customer: onboarding, registration, discovery and first scheduled booking on frozen business B0a.",
+    "goal": "Fresh customer: onboarding, registration, discovery and first scheduled booking on frozen business B0a.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234603",
+    "test_email": "qa.customer.new@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "c-qa-booker",
+    "platform": "android",
+    "profile": "Booking customer at 115%: search, rush/scheduled, schedule pickers, vouchers/wallet/referrals, receipts and extra-charge approval.",
+    "goal": "Booking customer at 115%: search, rush/scheduled, schedule pickers, vouchers/wallet/referrals, receipts and extra-charge approval.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234604",
+    "test_email": "qa.customer.booker@example.com",
+    "device": {
+      "name": "Pixel 5, Android 12, 115% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "c-qa-service",
+    "platform": "android",
+    "profile": "In-service customer on paired booking: tracking, chat/call pair, review, dispute, push, block/unblock.",
+    "goal": "In-service customer on paired booking: tracking, chat/call pair, review, dispute, push, block/unblock.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234605",
+    "test_email": "qa.customer.service@example.com",
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "c-qa-edge",
+    "platform": "android",
+    "profile": "Settings/edge customer at 130%: profile/settings/security/legal, permissions, delete account and guest re-entry.",
+    "goal": "Settings/edge customer at 130%: profile/settings/security/legal, permissions, delete account and guest re-entry.",
+    "locale": "en-PH",
+    "geo": [
+      11.2441,
+      125.0039
+    ],
+    "test_phone": "+639171234606",
+    "test_email": "qa.customer.edge@example.com",
+    "device": {
+      "name": "Pixel 5, Android 12, 130% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   }
 ]

@@ -22,6 +22,21 @@ if missing:
 other = [p for p in wanted if personas[p].get("platform", platform) != platform]
 if other:  # its device settings would be silently replaced by defaults
     raise SystemExit(f"Not {platform} personas: {other}. Put them in the other platform's list.")
+def json_map(name, value_type):
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return {}
+    try:
+        value = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{name} is not valid JSON: {exc}") from exc
+    if not isinstance(value, dict):
+        raise SystemExit(f"{name} must be a JSON object")
+    return value
+
+
+brief_map = json_map("BRIEF_MAP", str)
+budget_map = json_map("ACTION_BUDGET_MAP", int)
 rows = []
 for pid in wanted:
     p = personas[pid]
@@ -63,5 +78,17 @@ for pid in wanted:
         row.update({"profile": d.get("profile", "pixel_6"), "api": d.get("android_api", 34),
                     "font_scale": str(d.get("font_scale", 1.0)), "device": d.get("name", "Pixel 6, Android 14"),
                     "network": network})
+    row.setdefault("brief", "")
+    row.setdefault("action_budget", "")
+    if pid in brief_map:
+        brief = brief_map[pid]
+        if not isinstance(brief, str) or not brief or ".." in brief or brief.startswith("/") or "\\" in brief:
+            raise SystemExit(f"Invalid brief for {pid}: {brief!r}")
+        row["brief"] = brief
+    if pid in budget_map:
+        budget = budget_map[pid]
+        if isinstance(budget, bool) or not isinstance(budget, int) or budget < 1 or budget > 400:
+            raise SystemExit(f"Invalid action budget for {pid}: {budget!r}")
+        row["action_budget"] = budget
     rows.append(row)
 print(f"{platform}=" + json.dumps(rows, ensure_ascii=False))

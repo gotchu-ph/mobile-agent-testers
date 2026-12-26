@@ -56,6 +56,15 @@ on:
       brief:
         description: Agent brief file
         default: AGENT_BRIEF.md
+      brief_map:
+        description: "Optional JSON object mapping persona id to a brief file, e.g. {\"p-qa-staff1\":\"briefs/full-qa/...md\"}. Falls back to brief."
+        default: "{}"
+      action_budget_map:
+        description: "Optional JSON object mapping persona id to an action budget, e.g. {\"p-qa-staff1\":100}."
+        default: "{}"
+      max_parallel:
+        description: "Max Android emulator jobs to run at once (default 10; total across concurrent runs counts toward devices)."
+        default: "10"
       bug_report:
         description: "Bug to reproduce instead of exploring: an issue (owner/repo#123 or its URL) or the steps as text. Agents follow it: read it first"
         default: ""
@@ -117,6 +126,8 @@ jobs:
           I: ${{ inputs.ios_personas }}
           W: ${{ inputs.web_personas }}
           U: ${{ inputs.web_url }}
+          BRIEF_MAP: ${{ inputs.brief_map }}
+          ACTION_BUDGET_MAP: ${{ inputs.action_budget_map }}
         run: |
           { PERSONAS="$A" PLATFORM=android python3 scripts/matrix.py
             PERSONAS="$I" PLATFORM=ios python3 scripts/matrix.py
@@ -271,7 +282,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 10   # model usage: see "Costs and limits" in the README
+      max-parallel: ${{ fromJSON(inputs.max_parallel) }}
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.android) }}
     steps:
@@ -406,7 +417,8 @@ jobs:
           LOCALE: ${{ matrix.locale }}
           GEO: ${{ matrix.geo }}
           APP_ID: ${{ inputs.app_id }}
-          BRIEF: ${{ inputs.bug_report != '' && inputs.brief == 'AGENT_BRIEF.md' && 'briefs/reproduce.md' || inputs.brief }}
+          BRIEF: ${{ matrix.brief || (inputs.bug_report != '' && inputs.brief == 'AGENT_BRIEF.md' && 'briefs/reproduce.md') || inputs.brief }}
+          ACTION_BUDGET: ${{ matrix.action_budget || '' }}
           MODEL: ${{ inputs.model }}
           LLM_BASE_URL: ${{ inputs.llm_base_url }}
           LLM_API_KEY: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.LLM_API_KEY || '' }}
