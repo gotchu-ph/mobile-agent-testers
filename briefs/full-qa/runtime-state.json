@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:24:36.702584+00:00",
+  "generated_at": "2026-12-27T05:02:17.992150+00:00",
   "slots": {
     "owner-B0a": {
       "phone": "+639171234608",
@@ -287,6 +287,14 @@
       "note": "FULLQA c-service seeded open dispute",
       "customer_slot": "c-qa-service",
       "business": "B0a"
+    },
+    "b0b_completed_history": {
+      "id": "3f9c4050-3a3e-4e29-833e-15cfe18c8467",
+      "bookingNumber": "GTC-2026-000160",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA follow-up completed history receipt",
+      "customer_slot": "c-qa-booker",
+      "business": "B0b"
     }
   },
   "admin": {
@@ -294,7 +302,7 @@
   },
   "notes": {
     "b0b_extra_charge_id": "bf8338f1-9330-4652-8799-a8c32a8996b2",
-    "b0b_extra_charge_request_id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
+    "b0b_extra_charge_request_id": "52857396-f3c4-445b-85db-a186fe4e95ff",
     "b0b_active_id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
     "cservice_dispute_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
     "cservice_dispute_booking_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
@@ -306,9 +314,6 @@
       "c-qa-new:+639171234603"
     ],
     "baseline_at": "2026-12-26T12:59:27.577843+00:00",
-    "followup_prepared_at": null,
-    "b6_reject_action_id": "followup-reject-b6",
-    "b6_reject_fields": ["ADDRESS", "BIR_2303", "DTI_SEC_CERT", "BUSINESS_PERMIT", "OWNER_ID", "PERSONAL_ID"],
     "admin_otp_gate": {
       "admin_id": "3e7a89ed-4492-8ddc-c161-53d9d2fc6547",
       "admin_email": "dhancomendoza@gmail.com",
@@ -338,6 +343,38 @@
     "b4_extra_charge_id": "38491891-7c6d-4580-a400-81ae0d0f7808",
     "wave_a_prepared_at": "2026-12-26T17:01:25.375216+00:00",
     "b6_profile_id": "43445d76-ea01-4686-8837-6bb38a75df63",
-    "b6_reject_reason": "FULLQA Wave B fixture rejection: upload corrected documents"
+    "b6_reject_reason": "FULLQA follow-up: fix address and re-upload documents",
+    "followup_prepared_at": "2026-12-27T05:02:17.991533+00:00",
+    "followup_invite": {
+      "source": "api",
+      "api_status": 200,
+      "inviteId": "75fd53cb-55c8-42d9-94c1-2e6f39bdecb3",
+      "staffId": "6ff6f28a-366e-452b-86ef-af6e006a211d"
+    },
+    "b6_reject_action_id": "followup2-reject-b6",
+    "b6_reject_fields": [
+      "ADDRESS",
+      "BIR_2303",
+      "DTI_SEC_CERT",
+      "BUSINESS_PERMIT",
+      "OWNER_ID",
+      "PERSONAL_ID"
+    ],
+    "b2_dispute_id": "31655eb0-fd2d-4cb3-848e-b58a2f78090f",
+    "b2_dispute_booking_id": "79a9f928-1b57-4c2e-b441-929ab6efce18",
+    "completed_history_booking_id": "3f9c4050-3a3e-4e29-833e-15cfe18c8467",
+    "completed_history_booking_number": "GTC-2026-000160",
+    "push_action_ids": {
+      "c-qa-service": "followup2-push-c-qa-service",
+      "p-qa-staff1": "followup2-push-p-qa-staff1"
+    },
+    "b0b_rush_ready": {
+      "online": true,
+      "rushEligible": true,
+      "city": "Tacloban",
+      "lat": 11.2441,
+      "lng": 125.0039
+    },
+    "b2_wallet_balance": 0
   }
 }
