@@ -8,8 +8,8 @@ Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Sign in wit
 ## Mission
 1. **C5 post-consent first tab taps**: Right after accepting the Privacy Policy/legal gate on this fresh install, immediately tap the Bookings tab once, then Chat/Activity/Profile tabs. The first tap must navigate immediately (no ignored/dead first tap or stale overlay). Also verify the gate unmounts and does not block taps.
 2. **C8 Profile sub-screen Back**: Open Profile -> Edit profile, Saved addresses, Notification preferences, Blocked accounts, Security (and legacy password-security if reachable). Use both header Back and hardware Back from each: must return to Profile consistently, not Home/blank/stale.
-3. **C9 Promo Off target**: In Notification preferences, inspect Offers & promos switch/row and each cadence option (Daily/Weekly/Off). Row/options must be >=48dp; tapping the row once toggles as expected (leave it off or on safely).
-4. **C10 controls**: In auth/onboarding (if reachable before sign-in or sign-out briefly), Browse as guest/back-to-menu control >=48dp; schedule step date/time cells >=48dp; Create ticket fields/buttons >=48dp; Filter chips/rows >=48dp.
+3. **C9 Promo Off target (fixed rerun)**: In Notification preferences, turn Offers & promos On, inspect Daily/Weekly/Off chips: all >=48dp in both dimensions; tap Off and confirm the master switch reads Off and the cadence chip row collapses (consistent with fresh Off state). Save/reopen to confirm. Leave it Off.
+4. **C10 controls (fixed rerun)**: In Create ticket Report a bug, Description and Steps to reproduce fields must be >=48dp tall; schedule date/time cells and Browse as guest/back-to-menu controls >=48dp.
 5. **C2/C3 100% sanity**: Search results/service rows show full names; Create ticket Description/Attachments scroll clear of footer.
 
 ## Reporting

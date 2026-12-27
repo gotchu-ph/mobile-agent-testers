@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:33:08.180059+00:00",
+  "generated_at": "2026-12-27T11:23:13.363343+00:00",
   "slots": {
     "owner-B0a": {
       "phone": "+639171234608",
@@ -303,6 +303,14 @@
       "note": "FULLQA deferred-minors owner-a block chat",
       "customer_slot": "c-qa-booker",
       "business": "B1"
+    },
+    "edge_completed_history": {
+      "id": "e68ce2aa-d42a-40d7-b1e5-e29e30b6c971",
+      "bookingNumber": "GTC-2026-000171",
+      "status": "PENDING_PAYOUT",
+      "note": "FULLQA deferred-minors completed history edge",
+      "customer_slot": "c-qa-edge",
+      "business": "B0b"
     }
   },
   "admin": {
@@ -310,7 +318,7 @@
   },
   "notes": {
     "b0b_extra_charge_id": "bf8338f1-9330-4652-8799-a8c32a8996b2",
-    "b0b_extra_charge_request_id": "725141d4-89f2-4eac-b99c-5f2c5ba2b87a",
+    "b0b_extra_charge_request_id": "9d8400fa-d112-400c-bd5f-61232687b5c3",
     "b0b_active_id": "16dfdc64-1ae9-4fb4-95ec-b7494bfd515d",
     "cservice_dispute_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
     "cservice_dispute_booking_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
@@ -352,12 +360,12 @@
     "wave_a_prepared_at": "2026-12-26T17:01:25.375216+00:00",
     "b6_profile_id": "43445d76-ea01-4686-8837-6bb38a75df63",
     "b6_reject_reason": "FULLQA follow-up: fix address and re-upload documents",
-    "followup_prepared_at": "2026-12-27T10:29:15.715334+00:00",
+    "followup_prepared_at": "2026-12-27T11:22:41.698029+00:00",
     "followup_invite": {
       "source": "api",
       "api_status": 200,
-      "inviteId": "9786b2e7-86bd-4849-afaa-9063c4ff1077",
-      "staffId": "5796e664-5479-4062-ae4c-88893c6e12e9"
+      "inviteId": "7eaa5382-f8f3-485d-861c-e979391dda9d",
+      "staffId": "0e684db9-059e-4592-9b08-e38754388530"
     },
     "b6_reject_action_id": "followup2-reject-b6",
     "b6_reject_fields": [
@@ -384,16 +392,18 @@
       "lng": 125.0039
     },
     "b2_wallet_balance": 0,
-    "deferred_minors_prepared_at": "2026-12-27T10:33:07.002126+00:00",
+    "deferred_minors_prepared_at": "2026-12-27T11:23:12.154432+00:00",
     "deferred_block_booking_id": "5a9568e6-ed5c-4586-af0b-f1db9d9df181",
     "deferred_block_booking_number": "GTC-2026-000169",
-    "deferred_b6_reject_id": "deferred-minors-reject-b6",
+    "deferred_b6_reject_id": "deferred-minors-reject-b6-v2",
     "deferred_pair_booking_id": "887944eb-9b10-496b-9dc7-7bd43ff7df76",
     "deferred_pair_booking_number": "GTC-2026-000148",
     "deferred_staff1_booking_id": "c20f4443-16be-4022-80a9-9b9c3c5c3072",
     "deferred_staff1_booking_number": "GTC-2026-000146",
     "deferred_completed_history_id": "e18b2b14-6e9c-40fd-929e-1592e7cc0e47",
     "deferred_completed_history_number": "GTC-2026-000165",
-    "deferred_b0b_extra_charge_request_id": "725141d4-89f2-4eac-b99c-5f2c5ba2b87a"
+    "deferred_b0b_extra_charge_request_id": "9d8400fa-d112-400c-bd5f-61232687b5c3",
+    "deferred_edge_history_id": "e68ce2aa-d42a-40d7-b1e5-e29e30b6c971",
+    "deferred_edge_history_number": "GTC-2026-000171"
   }
 }
