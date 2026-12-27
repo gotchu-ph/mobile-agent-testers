@@ -4,7 +4,7 @@ Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Use only te
 
 ## Account and role
 - App: customer; phone `+639171234604`; role: BOOKER on frozen business B0b at 115% font.
-- Fixture IDs, booking/service names, business names and phone `+639171234607` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
+- Fixture IDs, booking/service names, business names and phone `+639171234613` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
 
 ## Mission
 Mission A (discovery and booking variants, 115%):

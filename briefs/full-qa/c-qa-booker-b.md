@@ -4,11 +4,11 @@ Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Use only te
 
 ## Account and role
 - App: customer; phone `+639171234604`; role: BOOKER on frozen business B0b at 115% font.
-- Fixture IDs, booking/service names, business names and phone `+639171234607` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
+- Fixture IDs, booking/service names, business names and phone `+639171234613` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
 
 ## Mission
 Mission B (manage booking + approvals at 115%):
-1. My Bookings Current/History cards; open seeded active/upcoming booking detail: schedule/footer clearance, tracking entry, cancel/reschedule flow (open/validation; cancel only a dedicated fixture booking if runtime-state marks it safe).
+1. My Bookings Current/History cards; open seeded active/upcoming booking detail: schedule/footer clearance, tracking entry, cancel flow (open/validation; cancel only a dedicated fixture booking if runtime-state marks it safe). Rescheduling is not supported for consumer bookings: verify booking detail shows "Need a different time? Cancel and rebook or contact support" with working Cancel and Contact support actions instead of a reschedule control.
 2. Approve the fixture-seeded pending extra charge on the designated booking; verify amount/copy/success and that unrelated bookings untouched. Review prompt/sheet open, rating helper fixed height, keyboard Cancel/Post visibility, close without submitting unless fixture designates a safe review booking.
 3. Verify 115% layout across checkout/booking/profile surfaces and accessibility targets; report fixture artifacts vs product bugs.
 

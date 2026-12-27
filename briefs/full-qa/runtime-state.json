@@ -299,21 +299,16 @@
     "cservice_dispute_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
     "cservice_dispute_booking_id": "a7311afd-f2d2-4f30-b7a2-62e1a58b70cc",
     "pair_booking_id": "887944eb-9b10-496b-9dc7-7bd43ff7df76",
-    "invited_phone": "+639171234607",
+    "invited_phone": "+639171234613",
     "invite_status": 200,
     "unregistered_slots": [
       "p-qa-new:+639171234602",
       "c-qa-new:+639171234603"
     ],
     "baseline_at": "2026-12-26T12:59:27.577843+00:00",
-    "pre_wave_b_invite": {
-      "status": 409,
-      "response": {
-        "error": "Conflict",
-        "message": "This mobile number has a pending invitation for this business. Revoke the existing invite before sending a new one.",
-        "status": 409
-      }
-    },
+    "followup_prepared_at": null,
+    "b6_reject_action_id": "followup-reject-b6",
+    "b6_reject_fields": ["ADDRESS", "BIR_2303", "DTI_SEC_CERT", "BUSINESS_PERMIT", "OWNER_ID", "PERSONAL_ID"],
     "admin_otp_gate": {
       "admin_id": "3e7a89ed-4492-8ddc-c161-53d9d2fc6547",
       "admin_email": "dhancomendoza@gmail.com",

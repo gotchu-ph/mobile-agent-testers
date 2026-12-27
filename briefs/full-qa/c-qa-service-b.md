@@ -4,7 +4,7 @@ Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Use only te
 
 ## Account and role
 - App: customer; phone `+639171234605`; role: CUSTOMER on paired booking with staff1 at business B4.
-- Fixture IDs, booking/service names, business names and phone `+639171234607` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
+- Fixture IDs, booking/service names, business names and phone `+639171234613` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
 
 ## Mission
 Mission B (review/dispute/push/block):

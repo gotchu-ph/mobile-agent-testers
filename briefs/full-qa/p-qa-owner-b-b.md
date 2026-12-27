@@ -3,8 +3,8 @@
 Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Use only test data from that file. If the app is signed out, sign in with this slot's phone and OTP `123456` (accept Privacy Policy/legal re-consent if prompted). Never delete data/accounts outside your stated scope; leave destructive actions for the last step. Report product defects, fixture/harness failures and blocked steps; separate fixture issues from product bugs. Capture screenshots for every action.
 
 ## Account and role
-- App: partner; phone `+639171234598`; role: OWNER of isolated business FULLQA Owner B Finance (B2), dark theme.
-- Fixture IDs, booking/service names, business names and phone `+639171234607` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
+- App: partner; phone `+639171234598`; role: OWNER of isolated business FULLQA Owner B Finance (B2). Partner app is light-only (accepted limitation); verify light-theme contrast only.
+- Fixture IDs, booking/service names, business names and phone `+639171234613` (when applicable) are in `briefs/full-qa/runtime-state.json`. Use the exact slot entry. Never use production or another slot's account.
 
 ## Mission
 Mission B (disputes/support/account lifecycle, dark theme):
