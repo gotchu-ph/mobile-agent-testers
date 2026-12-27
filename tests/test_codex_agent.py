@@ -90,7 +90,8 @@ class CodexAgent(unittest.TestCase):
     def test_same_commands_and_files_as_claude(self):
         commands, reads, writes = codex_agent.grants(ALLOWED, ROOT)
         scripts = ROOT / "scripts/android"
-        self.assertEqual(commands, [["adb"], ["python3", str(scripts / "screen.py")], ["python3", str(scripts / "type.py")]])
+        self.assertEqual(commands, [["adb"], ["python3", str(scripts / "screen.py")], ["python3", str(scripts / "type.py")],
+                                    ["python3", str(scripts / "watch_call.py")]])
         self.assertEqual(reads, ["AGENT_BRIEF.md", "briefs", "personas.json", "bug_report.md"])
         self.assertEqual(writes, ["results"])
 

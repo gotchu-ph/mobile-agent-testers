@@ -1,6 +1,7 @@
 """Full-QA 10-device plan scaffolding: manifest, per-persona briefs, coverage checker."""
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -94,9 +95,9 @@ class PerPersonaBriefs(unittest.TestCase):
     def test_workflow_wires_brief_map_action_budget_within_input_limit(self):
         for token in ("BRIEF_MAP: ${{ inputs.brief }}", "matrix.brief ||", "ACTION_BUDGET: ${{ matrix.action_budget || '' }}", "max-parallel: 10"):
             self.assertIn(token, WORKFLOW)
-        import yaml
-        workflow = yaml.safe_load(WORKFLOW)
-        inputs = workflow[True]["workflow_dispatch"]["inputs"]
+        dispatch = WORKFLOW.split("workflow_dispatch:", 1)[1].split("\npermissions:", 1)[0]
+        inputs = re.findall(r"^      ([a-z_]+):\s*$", dispatch, re.M)
+        self.assertTrue(inputs)
         self.assertLessEqual(len(inputs), 25)
         self.assertNotIn("brief_map", inputs)
         self.assertNotIn("action_budget_map", inputs)

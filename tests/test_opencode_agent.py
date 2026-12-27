@@ -118,7 +118,7 @@ class OpenCodeAgent(unittest.TestCase):
         scripts = ROOT / "scripts/android"
         self.assertEqual([res for action, res in allowed if action == "shell"],
                          ["adb shell *", "adb exec-out *", "adb logcat *", "adb devices *", f"python3 {scripts / 'screen.py'} *", f"python3 {scripts / 'type.py'} *",
-                          "sleep *"])   # no ls or mkdir: OpenCode would not keep their paths under results/
+                          f"python3 {scripts / 'watch_call.py'} *", "sleep *"])   # no ls or mkdir: OpenCode would not keep their paths under results/
         self.assertEqual({res for action, res in allowed if action == "edit"}, {"results", "results/*"})
         self.assertEqual({res for action, res in allowed if action == "read"},
                          {"AGENT_BRIEF.md", "AGENT_BRIEF.md/*", "briefs", "briefs/*", "personas.json",
@@ -140,6 +140,7 @@ class OpenCodeAgent(unittest.TestCase):
             ("shell", "adb shell input text install", "allow"),
             ("shell", f"python3 {screen} results/anna 01", "allow"),
             ("shell", f'python3 {ROOT / "scripts/android/type.py"} "anna+test@example.com"', "allow"),
+            ("shell", f"python3 {ROOT / 'scripts/android/watch_call.py'} --seconds 30", "allow"),
             ("shell", "sleep 2", "allow"),
             ("shell", "adb exec-out screencap -p", "allow"),
             # their paths are not checked: they would reach any folder
