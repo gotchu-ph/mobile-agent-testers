@@ -13,7 +13,7 @@ Read `AGENT_BRIEF.md` and `briefs/full-qa/runtime-state.json` first. Use only te
 4. Schedule dates: open service schedule step; verify selected date/schedule uses Manila calendar (Dec 28-30 2026 available/not skipped) and is preserved when returning.
 5. Reschedule disposition: open B0b active booking detail; verify "Need a different time? Cancel and rebook or contact support" note/actions and working Contact support path; no reschedule control.
 6. Dispute flow: on `GTC-2026-000160` (Completed) verify the file-new-dispute entry/panel is visible/reachable; check consistent SLA/countdown copy and 48dp evidence buttons. Do not submit a real dispute (open form and cancel/back) so the fixture stays clean.
-7. Approve seeded pending extra charge on active booking if still pending; verify QR/amount and approval copy.
+7. Extra charge on active booking: open Review extra charge and tap Pay with QR Ph to verify amount/QR. Do NOT simulate payment. Tap Close on the QR, then reopen Review extra charge: it must offer “Refresh payment status” (not a dead-end disabled “Payment processing” button); tap Refresh and confirm the screen returns to a payable state or accurate settled state. Also verify the Completed booking detail no longer shows the “Need a different time? Cancel and rebook…” card.
 
 ## Reporting
 Use about 80-110 actions max; stop after two blockers or scope complete. Write `results/c-qa-booker/report.md` and `findings.json`; mark each numbered item PASS/FAIL/BLOCKED with evidence.
